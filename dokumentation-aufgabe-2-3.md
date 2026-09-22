@@ -40,6 +40,11 @@ kontrolliert, dass keine erfundenen Links getestet werden.
 Für Aufgabe 3 wurde die Pipeline in `ci-3.yml` aufgeteilt. Sie besteht aus
 den drei Jobs `lint`, `test` und `deploy`.
 
+Mögliche Varianten wären ein einziger Job mit allen Schritten, getrennte Jobs
+für Linting und Tests oder zusätzliche Jobs für Build, Veröffentlichung und
+Deployment. Ich habe die einfache Variante mit den drei Jobs gewählt, weil sie
+die Anforderungen erfüllt und leicht verständlich bleibt.
+
 Die Jobs `lint` und `test` können parallel laufen, weil sie unabhängig
 voneinander sind. Da jeder Job auf einem eigenen Runner läuft, enthält jeder
 Job seinen eigenen Checkout, die Node.js-Einrichtung und die Installation der
