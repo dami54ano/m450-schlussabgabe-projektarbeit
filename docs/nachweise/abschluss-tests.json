@@ -1,0 +1,117 @@
+{
+  "command": "mvnw.cmd -B clean verify",
+  "handout": {
+    "errors": 0,
+    "tests": 4,
+    "green_commit": "58a12d0",
+    "branch": "bug-hunt",
+    "red_commit": "88ec723",
+    "skipped": 0,
+    "failures": 0
+  },
+  "skipped": 0,
+  "red_ci": "https://github.com/dami54ano/m450-schlussabgabe-projektarbeit/actions/runs/48077983843",
+  "date": "2026-12-08",
+  "code_commit": "d0421298723019e9e424a1d9a26cbf0a94d24d5f",
+  "failures": 0,
+  "errors": 0,
+  "coverage": [
+    {
+      "covered": 321,
+      "missed": 103,
+      "type": "INSTRUCTION"
+    },
+    {
+      "covered": 10,
+      "missed": 0,
+      "type": "BRANCH"
+    },
+    {
+      "covered": 61,
+      "missed": 29,
+      "type": "LINE"
+    },
+    {
+      "covered": 32,
+      "missed": 8,
+      "type": "COMPLEXITY"
+    },
+    {
+      "covered": 27,
+      "missed": 8,
+      "type": "METHOD"
+    },
+    {
+      "covered": 8,
+      "missed": 0,
+      "type": "CLASS"
+    }
+  ],
+  "suites": [
+    {
+      "skipped": 0,
+      "tests": 1,
+      "errors": 0,
+      "name": "ch.diethelm.backend.BackendApplicationTests",
+      "failures": 0
+    },
+    {
+      "skipped": 0,
+      "tests": 4,
+      "errors": 0,
+      "name": "ch.diethelm.backend.controller.GameApiIntegrationTest",
+      "failures": 0
+    },
+    {
+      "skipped": 0,
+      "tests": 7,
+      "errors": 0,
+      "name": "ch.diethelm.backend.controller.GameControllerIT",
+      "failures": 0
+    },
+    {
+      "skipped": 0,
+      "tests": 8,
+      "errors": 0,
+      "name": "ch.diethelm.backend.controller.GameControllerSliceTest",
+      "failures": 0
+    },
+    {
+      "skipped": 0,
+      "tests": 5,
+      "errors": 0,
+      "name": "ch.diethelm.backend.security.GameSecurityIT",
+      "failures": 0
+    },
+    {
+      "skipped": 0,
+      "tests": 5,
+      "errors": 0,
+      "name": "ch.diethelm.backend.service.GameBadgesTest",
+      "failures": 0
+    },
+    {
+      "skipped": 0,
+      "tests": 9,
+      "errors": 0,
+      "name": "ch.diethelm.backend.service.GameServiceMockitoTest",
+      "failures": 0
+    },
+    {
+      "skipped": 0,
+      "tests": 9,
+      "errors": 0,
+      "name": "ch.diethelm.backend.service.GameServiceTest",
+      "failures": 0
+    },
+    {
+      "skipped": 0,
+      "tests": 6,
+      "errors": 0,
+      "name": "ch.diethelm.backend.service.TitleNormalizerTest",
+      "failures": 0
+    }
+  ],
+  "profile": "h2",
+  "tests": 54
+}

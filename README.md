@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/dami54ano/m450-schlussabgabe-projektarbeit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/dami54ano/m450-schlussabgabe-projektarbeit/actions/workflows/ci.yml)
 
-Hier sind unsere fünf bisherigen Modul-450-Projekte gesammelt.
+Hier sind meine fünf bisherigen Modul-450-Projekte gesammelt. [Bearbeitung und Zugriff](docs/team.md).
 **Abgabe: 24.01.2027, 23:59 Uhr · Präsentation: 26.01.2027**
 
 ## Was ist wo?
@@ -17,6 +17,10 @@ Hier sind unsere fünf bisherigen Modul-450-Projekte gesammelt.
 | `postman/` | Schnittstellentests mit Collection und lokaler Umgebung |
 | `unterlagen/` | Projektauftrag als PDF |
 | [Abgabe-Checkliste](ABGABE-CHECKLISTE.md) | Was für die Schlussabgabe noch fehlt |
+| [Testkonzept](docs/testkonzept.md) | Strategie, Risiken und Abnahmekriterien |
+| [Review](docs/review-checkliste.md) / [Debugging](docs/debugging.md) | Befunde, Korrekturen und Testnachweise |
+
+Handout-Fork: [GamesLibraryHandout – bug-hunt](https://github.com/dami54ano/GamesLibraryHandout/tree/bug-hunt) mit drei behobenen Fehlern und Regressionstests.
 
 Im Arbeitsstand sind die GamesLibrary-Tests aus dem TDD-, Unit-Tests- und CI-Projekt zusammengeführt. Die ursprünglichen Versionen bleiben unter `projekte/` erhalten. Details: [Zusammenführung](docs/test-zusammenfuehrung.md) und [Testbericht](docs/testbericht.md).
 
@@ -73,10 +77,10 @@ Frontend: http://localhost:3000 · Backend: http://localhost:8080
 
 ## Noch offen
 
-Die Sammlung ist **noch nicht abgabefertig**. Es fehlen unter anderem Testkonzept, Controller-Slice-Tests, Review- und Debugging-Protokolle. Auch Teamangaben, Handout-Fork und Lehrperson-Zugriff sind noch zu ergänzen. Die Zulässigkeit der vorhandenen KI-unterstützten Postman-Arbeit muss mit der Lehrperson geklärt werden.
+Testkonzept, acht Controller-Slice-Tests, technisches Selbstreview und vier Debugging-Einträge sind vorhanden. **Noch nicht abgabefertig:** Ein echtes Peer-/Re-Review fehlt. Ich ergänze meinen vollständigen Namen und lade die Lehrperson selbst ein. Einzelarbeit und KI-Hilfsmittel müssen mit der Lehrperson geklärt werden; weitere offene Nachweise stehen in der Checkliste.
 
 Alle offenen Punkte stehen in der [Checkliste](ABGABE-CHECKLISTE.md), die genauen Anforderungen im [Auftragsabgleich](ABGLEICH-SCHLUSSABGABE.md).
 
 ## Hilfsmittel
 
-Codex wurde für Zusammenstellung, Dokumentation, Vergleich und Ausführung der vorhandenen Tests eingesetzt. Für die Zusammenführung wurden bestehende Dateien übernommen, ein Testklassenname sowie Maven- und CI-Konfiguration angepasst. Die Postman-Originaldokumentation weist ausdrücklich auf KI-generierte Vorbereitung hin. Frühere KI-Angaben bleiben erhalten und müssen vom Team vollständig ergänzt werden. Laut Projektauftrag sind KI-Reviews und Hinweise erlaubt, KI-generierter Code jedoch nicht.
+Codex wurde für Zusammenstellung, Dokumentation, Review und Testausführung eingesetzt. Die neuen Controller-Slice-Tests, der Parameterfehler-Fix sowie die Handout-Regressionstests und -Fixes sind KI-generiert. Auch die Postman-Originaldokumentation nennt KI-generierte Vorbereitung. **Der Projektauftrag verbietet KI-generierten Code**; diese Ergänzungen dürfen nicht als selbst erbrachte Schülerleistung ausgegeben werden. Ihre Verwendung muss mit der Lehrperson geklärt werden. Frühere Hilfsmittelangaben bleiben erhalten.

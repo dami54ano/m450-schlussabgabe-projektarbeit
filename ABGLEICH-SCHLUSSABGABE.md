@@ -6,7 +6,13 @@ Stand: 08.12.2026. Grundlage: `unterlagen/90.1_Projektauftrag_Testartefakte_Game
 
 Die folgende ursprüngliche Bestandsaufnahme beschreibt den Stand **vor** der Testzusammenführung. Inzwischen wurden die vorhandenen GamesLibrary-Tests übernommen und eine weitere lokale Postman-Arbeit gefunden. Erfolgreich: 46 Backend-Tests, 5 React-Tests, 27 Cypress-Tests sowie 6 Postman-Requests mit 16 Prüfungen. Die gemeinsame CI ist grün. Aktuelle Resultate stehen im [Testbericht](docs/testbericht.md), Herkunft und Anpassungen in der [Zusammenführung](docs/test-zusammenfuehrung.md). Die [Checkliste](ABGABE-CHECKLISTE.md) ist nachgeführt. Die ausdrückliche KI-Herkunftsangabe der Postman-Arbeit bleibt bestehen; ihre formale Zulässigkeit ist offen.
 
-## Abgabeform und Termine
+## Weiterer Nachtrag: technische Ergänzungen am 08.12.2026
+
+Testkonzept (vor neuen Tests committed), acht echte Controller-Slices und vier nachvollziehbare Debugging-Einträge sind jetzt vorhanden. Aktuell 54 Backend-Tests grün; grüner CI-Lauf `48078401366` folgt auf den echten roten Lauf `48077983843`. Der eigene [Handout-Fork, bug-hunt](https://github.com/dami54ano/GamesLibraryHandout/tree/bug-hunt) enthält drei durch rote Tests nachgewiesene und anschliessend behobene Defekte, Gesamtlauf vier Tests grün. Die Review-Checkliste enthält ein ausdrücklich als KI-Selbstreview bezeichnetes technisches Review und eine separate leere Peer-/Re-Review-Vorlage.
+
+Der Bearbeiter arbeitet allein und lädt die Lehrperson später selbst ein; siehe [Teamangaben](docs/team.md). Echtes Fremdreview, persönlicher Name/Reflexion, Genehmigung der Einzelarbeit und Lehrerzugriff bleiben offen. Neue Tests und Fixes sind KI-generiert und offengelegt. Damit ist die Hilfsmittelvorgabe nicht erfüllt; technische Fertigstellung bedeutet keine formale Abgabefreigabe. Die nachfolgende ursprüngliche Bestandsaufnahme bleibt als historische Grundlage erhalten; den aktuellen Bearbeitungsstand zeigt die Checkliste.
+
+## Abgabeform und Termine (Auftragsvorgaben)
 
 - Neues privates Gruppenrepository, Abgabestand auf `main`, Lehrperson als Collaborator.
 - Abgabe in Teams: Repository-Link und zusätzlich Link zum eigenen Fork von `bbw-md/GamesLibraryHandout` mit `bug-hunt`-Regressionstests.
