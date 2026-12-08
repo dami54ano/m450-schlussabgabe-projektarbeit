@@ -15,21 +15,26 @@ Stand: 08.12.2026. Grundlage: Projektauftrag unter `unterlagen/` und Teams-Anwei
 
 - [ ] `docs/testkonzept.md`: sieben Elemente, mindestens drei bewertete Risiken, Teststufen, messbare Abnahmekriterien, Umgebungen; vor Teständerungen nachführen.
 - [ ] Methoden aus 3.1/3.2/5.1 auf GamesLibrary anwenden: Äquivalenzklassen, Grenzwerte, Entscheidungstabellen, Abdeckung, Mocks.
-- [ ] Unterschiedliche GamesLibrary-Teststände fachlich zusammenführen und Endstand überprüfen.
-- [ ] Mindestens zehn grüne Unit-Tests; mindestens drei mit Mock und `verify`; positive, negative und Grenzfälle; lesbare AAA-Struktur.
+- [x] Vorhandene GamesLibrary-Tests zusammenführen; Übernahmen und Abgrenzungen in `docs/test-zusammenfuehrung.md` dokumentieren.
+- [x] Mindestens zehn grüne Unit-Testausführungen; mindestens drei mit Mock und `verify`; positive, negative und Grenzfälle vorhanden (29 Unit-Testausführungen, teilweise überlappende Szenarien).
 - [ ] Echter TDD-Zyklus im Verlauf: zuerst roter Test, danach Implementierung und grüner Test.
-- [ ] Integrationstest mit `@SpringBootTest` und H2 grün.
+- [x] Integrationstests mit `@SpringBootTest` und H2 grün (lokaler Gesamtlauf: 46 Backend-Tests, 0 Fehler).
 - [ ] Controller-Tests mit `@WebMvcTest`, MockMvc und `@MockitoBean`, mindestens drei Fälle.
-- [ ] Postman-Collection und Umgebung in `postman/`, mindestens fünf Tests und grüner Runner-Nachweis.
+- [x] Vorhandene Postman-Collection und Umgebung nach `postman/` übernehmen; Newman: 6 Requests, 16 Prüfungen erfolgreich.
+- [ ] Zulässigkeit der KI-unterstützten Postman-Vorbereitung mit der Lehrperson klären; ursprünglicher Herkunftshinweis steht in `projekte/Handout-Postman/README.md`.
 - [ ] Stabilität und Unabhängigkeit von laufenden Fremddiensten prüfen.
-- [ ] Frühere E2E-Aufgabe und manuellen Usability-Test vervollständigen; leere Beobachtungsfelder der alten Testreports mit tatsächlich durchgeführten Tests ausfüllen.
+- [x] GamesLibrary-E2E-Suite mit Smoke-Test und eigenen Zusatztests ausführen: 27 Cypress-Tests erfolgreich.
+- [ ] Manuellen Usability-Test durchführen; leere Beobachtungsfelder der alten Testreports mit tatsächlich durchgeführten Tests ausfüllen.
 
 ## Pipeline und Berichte
 
-- [ ] Neuer grüner Lauf auf `main`, Link im README; nachvollziehbarer roter Lauf im Verlauf.
-- [ ] Abrufbares JaCoCo-Artefakt; Deploy nur nach grünen Tests über `needs`. Übernommenes Echo-Deployment anhand des Auftrags prüfen.
+- [x] Gemeinsame Backend-/Frontend-Pipeline auf `main` grün; Lauf 48075531532 im Testbericht verlinkt.
+- [ ] Nachvollziehbaren roten Pipeline-Lauf für die Schlussabgabe zuordnen; historische Fehler-Versuche liegen in den Original-Repositories.
+- [x] JaCoCo-Artefakt vorhanden; Deploy wartet über `needs` auf Backend und Frontend.
+- [ ] Prüfen, ob das übernommene Echo-Deployment für die Schlussabgabe genügt.
 - [ ] Für 5.3 verlangten Screenshot des Laufs mit JaCoCo-Artefakt ergänzen.
-- [ ] Einseitiger `docs/testbericht.md`: aktueller Stand, Resultate, Grenzen und Empfehlung; Zahlen mit JaCoCo und CI abgleichen.
+- [x] Kompakter `docs/testbericht.md` mit aktuellen Resultaten, Grenzen und Empfehlung; Backend-/React-Zahlen mit CI und Abdeckung mit lokalem JaCoCo-Bericht abgeglichen.
+- [ ] Testbericht nach allen weiteren Arbeiten vor der Schlussabgabe erneut aktualisieren.
 - [ ] README «Tests ausführen» inklusive Versionen, Wrapper-Befehlen, JaCoCo-Ort, Badge, Postman-Umgebung und «Hilfsmittel» vervollständigen und in zehn Minuten ausprobieren lassen.
 
 ## Review und Debugging

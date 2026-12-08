@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-08",
+  "code_commit": "abab3270ef973dcba34541e87eb1e04ada545b84",
+  "environment": {
+    "java": "Temurin 26.0.2",
+    "maven": "3.9.16",
+    "node": "22.16.0",
+    "npm": "11.19.0",
+    "newman": "6.2.1",
+    "os": "Windows"
+  },
+  "backend": {
+    "command": "mvnw.cmd -B clean verify (SPRING_PROFILES_ACTIVE=h2)",
+    "suites": [
+      {
+        "name": "ch.diethelm.backend.BackendApplicationTests",
+        "tests": "1",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0"
+      },
+      {
+        "name": "ch.diethelm.backend.controller.GameApiIntegrationTest",
+        "tests": "4",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0"
+      },
+      {
+        "name": "ch.diethelm.backend.controller.GameControllerIT",
+        "tests": "7",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0"
+      },
+      {
+        "name": "ch.diethelm.backend.security.GameSecurityIT",
+        "tests": "5",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0"
+      },
+      {
+        "name": "ch.diethelm.backend.service.GameBadgesTest",
+        "tests": "5",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0"
+      },
+      {
+        "name": "ch.diethelm.backend.service.GameServiceMockitoTest",
+        "tests": "9",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0"
+      },
+      {
+        "name": "ch.diethelm.backend.service.GameServiceTest",
+        "tests": "9",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0"
+      },
+      {
+        "name": "ch.diethelm.backend.service.TitleNormalizerTest",
+        "tests": "6",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0"
+      }
+    ],
+    "jacoco": [
+      {
+        "type": "INSTRUCTION",
+        "missed": "103",
+        "covered": "316"
+      },
+      {
+        "type": "BRANCH",
+        "missed": "0",
+        "covered": "10"
+      },
+      {
+        "type": "LINE",
+        "missed": "29",
+        "covered": "60"
+      },
+      {
+        "type": "COMPLEXITY",
+        "missed": "8",
+        "covered": "31"
+      },
+      {
+        "type": "METHOD",
+        "missed": "8",
+        "covered": "26"
+      },
+      {
+        "type": "CLASS",
+        "missed": "0",
+        "covered": "8"
+      }
+    ]
+  },
+  "postman": {
+    "warmup": "GET /api/games vor dem Runner; frischer lokaler Server mit Beispieldaten",
+    "requests": {
+      "total": 6,
+      "pending": 0,
+      "failed": 0
+    },
+    "assertions": {
+      "total": 16,
+      "pending": 0,
+      "failed": 0
+    },
+    "failures": 0
+  },
+  "ci": {
+    "url": "https://github.com/dami54ano/m450-schlussabgabe-projektarbeit/actions/runs/48075531532",
+    "code_commit": "abab3270ef973dcba34541e87eb1e04ada545b84",
+    "result": "success",
+    "backend_tests": 46,
+    "react_suites": 3,
+    "react_tests": 5,
+    "react_shards": 2,
+    "frontend_build": "success",
+    "artifact_check": "success",
+    "artifacts": [
+      "jacoco-backend",
+      "frontend-build"
+    ],
+    "deploy": "success"
+  },
+  "cypress": {
+    "command": "npm run e2e",
+    "version": "15.20.1",
+    "specs": 8,
+    "tests": 27,
+    "passed": 27,
+    "failed": 0,
+    "pending": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "duration": "01:42",
+    "backend": "lokales frisch gestartetes JAR; zuvor Newman-Lese-/Validierungspruefungen"
+  }
+}

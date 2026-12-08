@@ -18,7 +18,7 @@ Hier sind unsere fünf bisherigen Modul-450-Projekte gesammelt.
 | `unterlagen/` | Projektauftrag als PDF |
 | [Abgabe-Checkliste](ABGABE-CHECKLISTE.md) | Was für die Schlussabgabe noch fehlt |
 
-Im Arbeitsstand sind die GamesLibrary-Tests aus dem TDD-, Unit-Tests- und CI-Projekt zusammengeführt. Die ursprünglichen Versionen bleiben unter `projekte/` erhalten. Details: [Zusammenführung](docs/test-zusammenfuehrung.md).
+Im Arbeitsstand sind die GamesLibrary-Tests aus dem TDD-, Unit-Tests- und CI-Projekt zusammengeführt. Die ursprünglichen Versionen bleiben unter `projekte/` erhalten. Details: [Zusammenführung](docs/test-zusammenfuehrung.md) und [Testbericht](docs/testbericht.md).
 
 ## Tests ausführen
 

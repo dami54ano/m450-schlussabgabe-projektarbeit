@@ -2,6 +2,10 @@
 
 Stand: 08.12.2026. Grundlage: `unterlagen/90.1_Projektauftrag_Testartefakte_GamesLibrary_5IA23a.pdf`, insbesondere Seiten 3, 5, 7 und 8, sowie die Teams-Anweisung. Statische Prüfung der fünf in `quellen.json` festgehaltenen Stände und ihrer lokalen Git-Historien. Keine erneute Ausführung der Anwendungstests, keine Bestätigung aktueller GitHub-Läufe. «Vorhanden» bedeutet deshalb nicht automatisch «Bewertungskriterium erfüllt».
 
+## Nachtrag: Zusammenführung am 08.12.2026
+
+Die folgende ursprüngliche Bestandsaufnahme beschreibt den Stand **vor** der Testzusammenführung. Inzwischen wurden die vorhandenen GamesLibrary-Tests übernommen und eine weitere lokale Postman-Arbeit gefunden. Erfolgreich: 46 Backend-Tests, 5 React-Tests, 27 Cypress-Tests sowie 6 Postman-Requests mit 16 Prüfungen. Die gemeinsame CI ist grün. Aktuelle Resultate stehen im [Testbericht](docs/testbericht.md), Herkunft und Anpassungen in der [Zusammenführung](docs/test-zusammenfuehrung.md). Die [Checkliste](ABGABE-CHECKLISTE.md) ist nachgeführt. Die ausdrückliche KI-Herkunftsangabe der Postman-Arbeit bleibt bestehen; ihre formale Zulässigkeit ist offen.
+
 ## Abgabeform und Termine
 
 - Neues privates Gruppenrepository, Abgabestand auf `main`, Lehrperson als Collaborator.
