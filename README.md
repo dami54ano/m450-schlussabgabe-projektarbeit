@@ -44,6 +44,8 @@ Warten, bis der Server auf **http://localhost:8080** bereit ist. Eine neue Insta
 
 **3. Postman**, in einem weiteren Terminal, vor Cypress:
 
+Zuerst `http://localhost:8080/api/games` einmal im Browser öffnen und auf die Antwort warten. Das wärmt den Server für die vorhandene 500-ms-Prüfung auf; diese misst damit keinen Kaltstart. Alternativ in PowerShell: `Invoke-RestMethod http://localhost:8080/api/games | Out-Null`.
+
 ```powershell
 npx --yes newman@6.2.1 run postman/GamesLibrary.postman_collection.json -e postman/lokal.postman_environment.json
 ```
