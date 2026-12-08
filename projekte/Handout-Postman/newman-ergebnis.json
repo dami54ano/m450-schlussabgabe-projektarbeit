@@ -1,0 +1,122 @@
+{
+  "runner": "Newman 6.2.1",
+  "date": "2026-12-01",
+  "requests": {
+    "total": 6,
+    "pending": 0,
+    "failed": 0
+  },
+  "assertions": {
+    "total": 16,
+    "pending": 0,
+    "failed": 0
+  },
+  "results": [
+    {
+      "request": "01 Liste aller Spiele",
+      "status": 200,
+      "milliseconds": 45,
+      "tests": [
+        {
+          "name": "Status 200",
+          "passed": true
+        },
+        {
+          "name": "Antwort ist ein nicht leeres Array",
+          "passed": true
+        },
+        {
+          "name": "Antwortzeit unter 500 ms",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "request": "02 Suche mit Treffer",
+      "status": 200,
+      "milliseconds": 14,
+      "tests": [
+        {
+          "name": "Status 200",
+          "passed": true
+        },
+        {
+          "name": "Genau ein Treffer",
+          "passed": true
+        },
+        {
+          "name": "Treffer hat den gesuchten Titel",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "request": "03 Suche ohne Treffer",
+      "status": 200,
+      "milliseconds": 13,
+      "tests": [
+        {
+          "name": "Status 200",
+          "passed": true
+        },
+        {
+          "name": "Antwort ist eine leere Liste",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "request": "04 Unbekannte ID",
+      "status": 404,
+      "milliseconds": 12,
+      "tests": [
+        {
+          "name": "Status 404",
+          "passed": true
+        },
+        {
+          "name": "Fehlerbody meldet nicht gefunden",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "request": "05 Ungültiger POST",
+      "status": 400,
+      "milliseconds": 15,
+      "tests": [
+        {
+          "name": "Status 400",
+          "passed": true
+        },
+        {
+          "name": "Validierungsfehler nennt den Titel",
+          "passed": true
+        },
+        {
+          "name": "Zukünftiges Erscheinungsdatum wird abgewiesen",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "request": "06 Spiel nach ID und Schema",
+      "status": 200,
+      "milliseconds": 13,
+      "tests": [
+        {
+          "name": "Status 200",
+          "passed": true
+        },
+        {
+          "name": "Antwort gehört zur gespeicherten ID",
+          "passed": true
+        },
+        {
+          "name": "Schema enthält id, title und releaseDate",
+          "passed": true
+        }
+      ]
+    }
+  ]
+}

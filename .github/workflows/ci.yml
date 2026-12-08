@@ -1,6 +1,8 @@
 name: CI
 on: [push, pull_request]
 jobs:
+  frontend:
+    uses: ./.github/workflows/frontend.yml
   test:
     runs-on: ubuntu-latest
     strategy:
@@ -27,7 +29,7 @@ jobs:
           path: ${{ matrix.service }}/target/site/jacoco
           if-no-files-found: ignore
   deploy:
-    needs: test
+    needs: [test, frontend]
     runs-on: ubuntu-latest
     steps:
       - run: echo "deploy"
