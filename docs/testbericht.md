@@ -19,6 +19,6 @@ JaCoCo nach dem aktuellen Backend-Lauf: **75,71 % Instructions** (321 von 424), 
 
 Testkonzept und vier Debugging-Einträge sind vorhanden. Der [rote CI-Lauf](https://github.com/dami54ano/m450-schlussabgabe-projektarbeit/actions/runs/48077983843) beweist die beiden Parameterfehler vor dem Fix und das Überspringen von Deploy. Der anschliessende [grüne CI-Lauf für d042129](https://github.com/dami54ano/m450-schlussabgabe-projektarbeit/actions/runs/48078401366) bestätigt den korrigierten Code; `jacoco-backend` (222935 Bytes) und `frontend-build` (111271 Bytes) sind als Artefakte vorhanden. Siehe [Debugging-Protokoll](debugging.md).
 
-**Empfehlung:** Technisch sind die neuen Tests lokal grün. Noch keine abschliessende Freigabe zur Schlussabgabe: echtes Peer-/Re-Review, persönliche Reflexion, Einzelarbeitsklärung und Lehrerzugriff fehlen. Die 500-ms-Prüfung in Postman ist lastabhängig. Die formale Zulässigkeit des KI-generierten Codes muss geklärt werden; die technische Funktionsfähigkeit hebt das Verbot im Auftrag nicht auf.
+**Empfehlung:** Technisch sind die neuen Tests lokal grün. Noch keine abschliessende Freigabe zur Schlussabgabe: echtes Peer-/Re-Review, Einzelarbeitsklärung und Lehrerzugriff fehlen. Die 500-ms-Prüfung in Postman ist lastabhängig. Die formale Zulässigkeit des KI-generierten Codes muss geklärt werden; die technische Funktionsfähigkeit hebt das Verbot im Auftrag nicht auf.
 
 Dieser Bericht wurde mit Codex aus den tatsächlich ausgeführten Prüfungen erstellt. Er ersetzt keine persönliche Reflexion oder ein Team-Review.

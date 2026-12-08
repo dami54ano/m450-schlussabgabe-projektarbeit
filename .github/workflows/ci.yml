@@ -28,8 +28,24 @@ jobs:
           name: jacoco-${{ matrix.service }}
           path: ${{ matrix.service }}/target/site/jacoco
           if-no-files-found: ignore
+      - name: Geprüftes JAR sichern
+        uses: actions/upload-artifact@v4
+        with:
+          name: backend-jar-build
+          path: backend/target/backend-0.0.1-SNAPSHOT.jar
+          if-no-files-found: error
+          retention-days: 1
   deploy:
     needs: [test, frontend]
     runs-on: ubuntu-latest
     steps:
-      - run: echo "deploy"
+      - uses: actions/download-artifact@v4
+        with:
+          name: backend-jar-build
+          path: release
+      - name: JAR bereitstellen
+        uses: actions/upload-artifact@v4
+        with:
+          name: gameslibrary-backend
+          path: release/backend-0.0.1-SNAPSHOT.jar
+          if-no-files-found: error

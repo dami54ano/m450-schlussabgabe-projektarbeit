@@ -2,85 +2,73 @@
 
 [![CI](https://github.com/dami54ano/m450-schlussabgabe-projektarbeit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/dami54ano/m450-schlussabgabe-projektarbeit/actions/workflows/ci.yml)
 
-Hier sind meine fünf bisherigen Modul-450-Projekte gesammelt. [Bearbeitung und Zugriff](docs/team.md).
+Meine fünf bisherigen Modul-450-Projekte sind hier gesammelt. Die GamesLibrary-Tests sind zusammengeführt; die Originale bleiben unter `projekte/` erhalten.
+
 **Abgabe: 24.01.2027, 23:59 Uhr · Präsentation: 26.01.2027**
 
 ## Was ist wo?
 
-| Ordner / Datei | Inhalt |
+| Ort | Inhalt |
 |---|---|
-| `backend/` | GamesLibrary-Backend mit Java und Tests |
-| `frontend/` | GamesLibrary-Weboberfläche mit React |
-| `projekte/` | Alle fünf Originalprojekte mit ihren Dokumentationen |
-| `.github/workflows/ci.yml` | Automatische Backend-Tests und JaCoCo-Bericht |
-| `.github/workflows/frontend.yml` | Frontend-Build und React-Tests in zwei Shards |
-| `postman/` | Schnittstellentests mit Collection und lokaler Umgebung |
-| `unterlagen/` | Projektauftrag als PDF |
-| [Abgabe-Checkliste](ABGABE-CHECKLISTE.md) | Was für die Schlussabgabe noch fehlt |
-| [Testkonzept](docs/testkonzept.md) | Strategie, Risiken und Abnahmekriterien |
-| [Review](docs/review-checkliste.md) / [Debugging](docs/debugging.md) | Befunde, Korrekturen und Testnachweise |
+| `backend/`, `frontend/` | Anwendung und automatisierte Tests |
+| `postman/` | Collection und Umgebung |
+| `projekte/` | Originalprojekte |
+| `docs/` | Testkonzept, Berichte und Review-Unterlagen |
+| [Checkliste](ABGABE-CHECKLISTE.md) | Stand und nächste Aufgaben |
 
-Handout-Fork: [GamesLibraryHandout – bug-hunt](https://github.com/dami54ano/GamesLibraryHandout/tree/bug-hunt) mit drei behobenen Fehlern und Regressionstests.
-
-Im Arbeitsstand sind die GamesLibrary-Tests aus dem TDD-, Unit-Tests- und CI-Projekt zusammengeführt. Die ursprünglichen Versionen bleiben unter `projekte/` erhalten. Details: [Zusammenführung](docs/test-zusammenfuehrung.md) und [Testbericht](docs/testbericht.md).
+[Handout-Fork](https://github.com/dami54ano/GamesLibraryHandout/tree/bug-hunt). Einzelbearbeitung; die Lehrperson lade ich selbst ein.
 
 ## Tests ausführen
 
-Voraussetzung: **JDK 26**. Maven **3.9.16** wird automatisch über den mitgelieferten Wrapper geladen.
+Voraussetzungen: **JDK 26**, **Node.js 22 mit npm**. Maven **3.9.16** lädt der Wrapper automatisch. `JAVA_HOME` muss auf JDK 26 zeigen; dessen `bin` muss im PATH stehen. Prüfen: `java -version`, `node --version`, `npm --version`. Erste Downloads benötigen Internet und zusätzliche Zeit.
 
-`JAVA_HOME` muss auf JDK 26 zeigen. Für das Frontend und Newman wird **Node.js 22 mit npm** benötigt.
+Alle Terminals beginnen im Repository-Hauptordner. Unter Windows PowerShell die Befehle wie angegeben verwenden; unter Linux/macOS `./mvnw` statt `./mvnw.cmd`.
 
-Im Projektordner ein PowerShell-Terminal öffnen:
+**1. Backend-Tests** (eigene H2-Testdatenbank, kein Server nötig):
 
 ```powershell
 cd backend
-$env:SPRING_PROFILES_ACTIVE = 'h2'
-.\mvnw.cmd -B clean verify
+./mvnw.cmd -B clean verify
 ```
 
-Unter Linux/macOS: im Ordner `backend` den Befehl `SPRING_PROFILES_ACTIVE=h2 ./mvnw -B clean verify` verwenden.
+JaCoCo: `backend/target/site/jacoco/index.html`. Mockito 5 und JUnit 6: [Begründung zur Version](docs/versionshinweise.md).
 
-Der Test startet seine eigene H2-Datenbank. Den Bericht zur Testabdeckung danach unter `backend/target/site/jacoco/index.html` öffnen.
+**2. Backend für Postman und Cypress starten**, in einem eigenen Terminal:
 
-React-Tests aus der Repository-Wurzel:
+```powershell
+cd backend
+./mvnw.cmd spring-boot:run
+```
+
+Warten, bis der Server auf **http://localhost:8080** bereit ist. Eine neue Instanz enthält die Beispieldaten. Beenden mit `Ctrl+C`.
+
+**3. Postman**, in einem weiteren Terminal, vor Cypress:
+
+```powershell
+npx --yes newman@6.2.1 run postman/GamesLibrary.postman_collection.json -e postman/lokal.postman_environment.json
+```
+
+Alternativ beide JSON-Dateien in Postman importieren, Umgebung **lokal** wählen und Collection ausführen. Die vorhandene 500-ms-Prüfung kann bei Kaltstart oder hoher Last fehlschlagen; [Details](postman/README.md).
+
+**4. React und Cypress**, bei weiterhin laufendem Backend:
 
 ```powershell
 cd frontend
 npm ci
-npm test
+npm run test:ci
+npm run e2e
 ```
 
-Cypress: Mit laufendem Backend im Ordner `frontend` den Befehl `npm run e2e` ausführen. Das Frontend wird dabei automatisch gestartet; Port 3000 muss frei sein.
+Cypress startet das Frontend; **Port 3000 muss frei sein**. Falls die Entwicklungsumgebung `ELECTRON_RUN_AS_NODE` setzt, vorher in PowerShell `Remove-Item Env:ELECTRON_RUN_AS_NODE -ErrorAction SilentlyContinue` ausführen. Cypress verändert Testdaten; vor einem erneuten Lauf das Backend neu starten.
 
-Postman: Collection und Umgebung aus `postman/` importieren, Umgebung **lokal** wählen und alle sechs Requests im Runner ausführen. Das Backend muss laufen. [Anleitung und Newman-Befehl](postman/README.md).
+## Anwendung und Pipeline
 
-Auf GitHub prüft die Pipeline bei Push und Pull Request das Backend und das Frontend. Unter **Actions** liegen die Ergebnisse sowie **jacoco-backend** und **frontend-build**. Deploy wartet auf beide Prüfungen und gibt bisher lediglich eine Meldung aus. Cypress und Postman werden lokal ausgeführt.
+Manuelle Bedienung bei laufendem Backend: im Ordner `frontend` nach `npm ci` den Befehl `npm start` ausführen. Oberfläche: **http://localhost:3000**.
 
-## Anwendung starten
+GitHub Actions prüft Backend und Frontend bei Push und Pull Request. Unter **Actions → Lauf → Artifacts** liegen `jacoco-backend`, `frontend-build` und nach erfolgreichen Prüfungen `gameslibrary-backend`. Letzteres enthält das startbare JAR: entpacken und mit `java -jar backend-0.0.1-SNAPSHOT.jar` starten. Deploy wartet mit `needs` auf beide Testbereiche. Postman und Cypress laufen lokal.
 
-Backend in einem PowerShell-Terminal:
+## Stand und Hilfsmittel
 
-```powershell
-cd backend
-.\mvnw.cmd spring-boot:run
-```
+**6.2 Controller-Test und Testbericht bearbeiten wir später.** Vorhandene Dateien sind Vorarbeit. Danach folgt 7.1; 7.2 und höhere Aufträge sind noch nicht als eigene Aufgaben abgeschlossen. Technische Vorarbeiten zu 8.1 bleiben erhalten.
 
-Frontend in einem zweiten Terminal, ebenfalls vom Projektordner aus (Node.js und npm erforderlich):
-
-```powershell
-cd frontend
-npm ci
-npm start
-```
-
-Frontend: http://localhost:3000 · Backend: http://localhost:8080
-
-## Noch offen
-
-Testkonzept, acht Controller-Slice-Tests, technisches Selbstreview und vier Debugging-Einträge sind vorhanden. **Noch nicht abgabefertig:** Ein echtes Peer-/Re-Review fehlt. Ich ergänze meinen vollständigen Namen und lade die Lehrperson selbst ein. Einzelarbeit und KI-Hilfsmittel müssen mit der Lehrperson geklärt werden; weitere offene Nachweise stehen in der Checkliste.
-
-Alle offenen Punkte stehen in der [Checkliste](ABGABE-CHECKLISTE.md), die genauen Anforderungen im [Auftragsabgleich](ABGLEICH-SCHLUSSABGABE.md).
-
-## Hilfsmittel
-
-Codex wurde für Zusammenstellung, Dokumentation, Review und Testausführung eingesetzt. Die neuen Controller-Slice-Tests, der Parameterfehler-Fix sowie die Handout-Regressionstests und -Fixes sind KI-generiert. Auch die Postman-Originaldokumentation nennt KI-generierte Vorbereitung. **Der Projektauftrag verbietet KI-generierten Code**; diese Ergänzungen dürfen nicht als selbst erbrachte Schülerleistung ausgegeben werden. Ihre Verwendung muss mit der Lehrperson geklärt werden. Frühere Hilfsmittelangaben bleiben erhalten.
+Codex wurde für Zusammenführung, Dokumentation, Review, Konfiguration und Testausführung genutzt. Neue Controller-Slice-Tests, Parameterfehler-Fix sowie Handout-Regressionstests und -Fixes sind KI-generiert. Auch die Postman-Vorbereitung nennt KI-Unterstützung. **Der Auftrag verbietet KI-generierten Code.** Diese Arbeiten sind keine selbst erbrachte Schülerleistung; die zulässige weitere Verwendung muss mit der Lehrperson geklärt werden.

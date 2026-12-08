@@ -13,7 +13,7 @@ Bewertung: Eintrittswahrscheinlichkeit und Auswirkung jeweils 1 (gering) bis 3 (
 | Ungültige Anfragen werden gespeichert oder liefern HTTP 500 | 3 | 3 | 9 | Controller-Slice: ungültiger Body, fehlender Suchparameter, nicht numerische ID; Integration mit H2 |
 | Update oder Löschen verändert das falsche Spiel | 2 | 3 | 6 | Mockito-Service-Tests mit Argumentprüfung; CRUD-Integration |
 | Suche liefert falsche Treffer oder scheitert bei leerer Liste | 2 | 2 | 4 | Unit-, Integrations- und Postman-Tests mit Treffer und ohne Treffer |
-| UI-Änderung verhindert Bedienung | 2 | 2 | 4 | React-Tests, Cypress; manueller Usability-Test separat erforderlich |
+| UI-Änderung verhindert Bedienung | 2 | 2 | 4 | React-Tests, Cypress; manueller Usability-Test als ergänzende Prüfung |
 | Externe Steam-API ist nicht erreichbar | 2 | 2 | 4 | Externe Tests separat; kein Fremddienst für lokale CRUD-Abnahme erforderlich. Steam-Verhalten bleibt eine Abdeckungslücke |
 
 ## 2. Rollen
