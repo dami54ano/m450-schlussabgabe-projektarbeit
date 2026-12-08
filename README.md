@@ -1,310 +1,73 @@
-![CI](https://github.com/dami54ano/TDD-und-CI-CD-mit-GitHub-Actions/actions/workflows/ci.yml/badge.svg?branch=main)
+# Modul 450 – Schlussabgabe Projektarbeit
 
+[![CI](https://github.com/dami54ano/m450-schlussabgabe-projektarbeit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/dami54ano/m450-schlussabgabe-projektarbeit/actions/workflows/ci.yml)
 
-# Auftrag: Testing der GamesLibrary-Applikation
+**Arbeitsstand, noch keine vollständige Schlussabgabe.** Abgabe: **24.01.2027, 23:59 Uhr**, Präsentation: **26.01.2027**. Anforderungen und fehlende Nachweise: [Auftragsabgleich](ABGLEICH-SCHLUSSABGABE.md) und [Checkliste](ABGABE-CHECKLISTE.md).
 
-## Aufgabe 5.3: Integrationstest, Pipeline und Fehlerbericht
+Privates Gruppenrepository: [m450-schlussabgabe-projektarbeit](https://github.com/dami54ano/m450-schlussabgabe-projektarbeit). Teammitglieder und Handout-Fork sind noch zu ergänzen; Lehrperson-Zugriff ist noch einzurichten.
 
-Lokal am 24.11.2026 mit Java 26.0.2 und `SPRING_PROFILES_ACTIVE=h2` geprüft:
-`./mvnw -B clean verify` erfolgreich, **25 Tests, 0 Fehler, 0 Fehlschläge**.
+Zusammengestellt am 08.12.2026 für die gemeinsame Abgabe. Enthalten sind die fünf angegebenen Repositories als unveränderte Kopien ihres jeweiligen Standardbranches. Die genauen Commits stehen in [quellen.json](quellen.json).
 
-- `GameApiIntegrationTest`: vier Tests für Spielliste, Suche mit/ohne Treffer und unbekannte ID; `@SpringBootTest`, MockMvc und H2 prüfen Controller, Service und Repository zusammen.
-- `GameBadgesTest`: feste `Clock`, fünf Tests einschliesslich 30-Tage-Grenze und zukünftigem Erscheinungsdatum.
-- JaCoCo 0.8.16 erzeugt `backend/target/site/jacoco/index.html`.
-- Die bestehende CI-Matrix und `deploy` mit `needs: test` bleiben erhalten. `verify` erzeugt den Bericht, der als **jacoco-backend** hochgeladen wird.
-- [Fehlerbericht #2](https://github.com/dami54ano/TDD-und-CI-CD-mit-GitHub-Actions/issues/2): ungültige Anfragen liefern 500 statt 400; lokal über echtes HTTP reproduziert. Vorlage: `.github/ISSUE_TEMPLATE/bug.md`.
+## Wegweiser
 
-### Abdeckung des lokalen Builds
-
-| Bereich | Instructions | Branches |
-|---|---:|---:|
-| GameController | 26,83 % | nicht vorhanden |
-| GameService | 100,00 % | 100,00 % |
-| GameBadges | 100,00 % | 100,00 % |
-| Total | 56,04 % | 100,00 % |
-
-Werte aus den JaCoCo-XML-Zählern; HTML zeigt gekürzte ganze Prozentwerte.
-Nicht abgedeckter Code liegt unter anderem in den Schreibendpunkten des GameController,
-im SteamController und in Teilen des GlobalExceptionHandler.
-Einen sofortigen 80-%-Schwellwert würde ich bei aktuell 56,04 % nicht erzwingen,
-sondern zuerst fehlende CRUD- und Fehlerfälle sinnvoll prüfen.
-Abdeckung misst ausgeführten Code, nicht die Qualität der Assertions oder die
-Vollständigkeit der geprüften Anforderungen.
-
-### Erklärungen
-
-Ein Unit-Test isoliert eine Klasse und ersetzt Abhängigkeiten durch Mocks.
-Ein Integrationstest prüft hier zusätzlich HTTP-Mapping, JSON-Ausgabe, Repository-Abfrage
-und H2-Datenbank; beide Testarten finden unterschiedliche Fehler.
-
-Der ursprüngliche Badge-Test verglich das feste Datum 20.10.2026 mit der
-veränderlichen Systemzeit und wurde ab 20.11.2026 rot. Ursache: **Zeit**.
-Mit `Clock.fixed` ist im Test immer der 27.10.2026 in Europe/Zurich.
-Im Betrieb kann `Clock.systemDefaultZone()` übergeben werden.
-Das Datum manuell nachzuführen verschiebt den Fehler nur; eine feste Uhr macht
-das Ergebnis unabhängig vom Ausführungstag. Weitere Flaky-Ursachen sind Zufall
-(Gegenmittel: fester Seed) und gemeinsame Testdaten (Gegenmittel: isolierte Daten).
-
-### Abgabe
-
-- [Repository](https://github.com/dami54ano/TDD-und-CI-CD-mit-GitHub-Actions)
-- [Issue](https://github.com/dami54ano/TDD-und-CI-CD-mit-GitHub-Actions/issues/2)
-- [Pipeline-Läufe](https://github.com/dami54ano/TDD-und-CI-CD-mit-GitHub-Actions/actions/workflows/ci.yml): erfolgreichen Lauf öffnen, Zusammenfassung mit **jacoco-backend** unter **Artifacts** aufnehmen.
-- Lehrperson als Collaborator sicherstellen und die zwei Links mit dem Screenshot bis 29.11.2026, 23:59 Uhr in Teams abgeben.
-
-
-
-## Ausgangslage
-
-Die **GamesLibrary** ist eine Fullstack-Applikation zur Verwaltung einer persönlichen
-Spielesammlung. Sie besteht aus zwei Teilen:
-
-| Teil | Technologie | Verzeichnis |
-|---|---|---|
-| Backend | Spring Boot 4 (Java), REST-API, H2-In-Memory-Datenbank | `backend/` |
-| Frontend | React 19 mit TypeScript | `frontend/` |
-
-**Funktionsumfang:**
-- Spiele anzeigen, erstellen, bearbeiten und löschen (CRUD über `/api/games`)
-- Volltextsuche nach Titel (`GET /api/games/search?title=...`)
-- Sortierung der Liste nach Erscheinungsdatum
-- Import von Spieldaten via Steam-Suche (Backend als Proxy zur Steam Store API unter `/api/steam/**`)
-- Validierung: Titel ist Pflichtfeld, Erscheinungsdatum ist Pflichtfeld und darf nicht in der Zukunft liegen
-
-Im Ordner `frontend/cypress/` findet ihr bereits ein **Grundgerüst mit End-to-End-Tests**
-(Cypress). Schaut euch diese Tests zuerst an und führt sie aus – sie zeigen euch,
-wie die Applikation aufgebaut ist und wie man UI-Tests strukturiert.
-
-Dieser Auftrag baut direkt auf der Präsentation **"Einführung ins Testing"** auf, die wir
-gemeinsam im Detail besprochen haben. Ihr wendet die dort vorgestellten Testarten nun
-praktisch auf ein reales, kleines Projekt an.
-
-## Lernziele
-
-Nach Abschluss dieses Auftrags könnt ihr:
-
-- Unit-, Integrations-, System- und Akzeptanztests unterscheiden und selbständig schreiben
-- eure Tests korrekt in den Box-Ansatz einordnen (White-, Black-, Grey-Box) und begründen
-- Tests nach Testziel klassifizieren (Smoke, Regression, Performance, Usability, Accessibility, Security)
-- passende Werkzeuge für Backend- und Frontend-Tests einsetzen (JUnit 5, Mockito, MockMvc, Cypress)
-- die Ergebnisse eurer Tests nachvollziehbar dokumentieren
-
-## Voraussetzungen / Setup
-
-Startet beide Server, bevor ihr Integrations- oder E2E-Tests ausführt:
-
-```bash
-# Terminal 1 – Backend (läuft auf http://localhost:8080)
-cd backend
-./mvnw spring-boot:run
-
-# Terminal 2 – Frontend (läuft auf http://localhost:3000)
-cd frontend
-npm install
-npm start
-
-# Terminal 3 – Cypress interaktiv öffnen
-cd frontend
-npm run cypress:open
-```
-
-Backend-Unit- und Integrationstests führt ihr mit folgendem Befehl aus (Backend muss dafür
-**nicht** manuell gestartet sein, Spring Boot Test startet einen eigenen Testkontext):
-
-```bash
-cd backend
-./mvnw test
-```
-
-## Aufgabenübersicht
-
-| # | Testart (aus der Präsentation) | Box-Ansatz | Ort im Repo |
-|---|---|---|---|
-| 1 | Unit Tests | White-Box | `backend/src/test/java/.../service/GameServiceTest.java` |
-| 2 | Integration Tests | White-Box | `backend/src/test/java/.../controller/GameControllerIT.java` |
-| 3 | System Tests (E2E) | White-/Grey-Box | `frontend/cypress/e2e/` |
-| 4 | Smoke Test | White-Box | `frontend/cypress/e2e/00-smoke.cy.ts` |
-| 5 | Regressionstest | – | ganze bestehende Testsuite |
-| 6 | Security Test | Grey-/Black-Box | `backend/src/test/java/.../security/` oder Cypress |
-| 7 | Usability & Accessibility Test | Black-Box (manuell) | `TESTREPORT.md` |
-| 8 | Performance Test (Bonus) | Black-Box | `TESTREPORT.md` |
-| 9 | Klassifikation & Reflexion | – | `TESTREPORT.md` |
-
----
-
-## Teil 1 – Unit Tests (Backend)
-
-**Ziel:** Testet die Klasse `GameService` **isoliert**, d.h. ohne echte Datenbank. Mockt dazu
-das `GameRepository` mit Mockito (`@ExtendWith(MockitoExtension.class)`, `@Mock`, `@InjectMocks`).
-
-Erstellt die Datei `backend/src/test/java/ch/diethelm/backend/service/GameServiceTest.java`
-und deckt mindestens folgende Fälle ab:
-
-- `getAllGames()` gibt die Liste zurück, die das Repository liefert
-- `getGameById(id)` gibt das Spiel zurück, wenn es existiert
-- `getGameById(id)` wirft eine `NoSuchElementException`, wenn keine ID gefunden wird
-- `createGame(game)` ruft `repository.save(...)` auf und gibt das gespeicherte Spiel zurück
-- `updateGame(id, game)` überschreibt **alle** Felder des bestehenden Spiels korrekt
-- `updateGame(id, game)` wirft eine Exception, wenn die ID nicht existiert
-- `deleteGame(id)` löscht das Spiel, wenn es existiert
-- `deleteGame(id)` wirft eine Exception, wenn die ID nicht existiert
-- `searchByTitle(title)` delegiert korrekt an `findByTitleContainingIgnoreCase(...)`
-
-> **Hinweis:** Da ihr die interne Struktur des Codes kennt und gezielt einzelne Methoden mit
-> präparierten Mock-Rückgabewerten testet, sind das **White-Box Unit Tests**.
-
-## Teil 2 – Integrationstests (Backend)
-
-**Ziel:** Testet das Zusammenspiel von `GameController`, `GameService`, `GameRepository`
-und der echten H2-Datenbank. Verwendet `@SpringBootTest` zusammen mit `MockMvc`
-(`@AutoConfigureMockMvc`), damit echte HTTP-Requests gegen die Applikation laufen.
-
-Erstellt die Datei `backend/src/test/java/ch/diethelm/backend/controller/GameControllerIT.java`
-und deckt mindestens folgende Fälle ab:
-
-- `POST /api/games` mit gültigen Daten → Status `201 Created`, Response enthält generierte ID
-- `POST /api/games` **ohne Titel** → Status `400 Bad Request` mit Validierungsdetail zum Feld `title`
-- `POST /api/games` mit **Erscheinungsdatum in der Zukunft** → Status `400 Bad Request`
-- `GET /api/games/{id}` mit nicht existierender ID → Status `404 Not Found`
-- `GET /api/games/search?title=...` findet Treffer unabhängig von Gross-/Kleinschreibung
-- `PUT /api/games/{id}` aktualisiert einen bestehenden Datensatz und die Änderung ist danach
-  über `GET /api/games/{id}` sichtbar
-- `DELETE /api/games/{id}` entfernt den Datensatz; ein zweiter Löschversuch liefert `404`
-
-> **Hinweis:** Der `GlobalExceptionHandler` ist bereits für euch implementiert und liefert
-> strukturierte Fehlerantworten (`timestamp`, `status`, `error`, `details`/`message`).
-> Prüft in euren Tests gezielt diese Felder.
-
-## Teil 3 – System-/End-to-End-Tests (Frontend, Cypress)
-
-Im Ordner `frontend/cypress/e2e/` liegt bereits eine Testsuite, die den kompletten
-Klick-Workflow der Applikation abdeckt (Liste anzeigen, Suchen, Sortieren, Formularvalidierung,
-CRUD, Steam-Import). Führt diese Suite zuerst aus (`npm run cypress:open`) und lest euch die
-Tests durch.
-
-**Eure Aufgabe:** Ergänzt **mindestens drei eigene** E2E-Testfälle in einer neuen Datei
-`frontend/cypress/e2e/07-eigene-tests.cy.ts`, die noch nicht abgedeckte Szenarien prüfen, z. B.:
-
-- Suche mit Sonderzeichen oder sehr langem Suchbegriff
-- Bearbeiten eines Spiels abbrechen (Cancel) → Originaldaten bleiben unverändert in der Liste
-- Ein simulierter Serverfehler (`cy.intercept` mit Status `500` auf `GET /api/games`) → die
-  Fehlermeldung in der UI wird korrekt angezeigt
-- Verhalten bei einem ungültigen Bild-URL (`onError`-Fallback auf "No Image")
-
-## Teil 4 – Smoke Test
-
-**Ziel:** Ein Smoke Test prüft nur die grundlegendste Funktionalität – "läuft die Applikation
-überhaupt?". Erstellt `frontend/cypress/e2e/00-smoke.cy.ts` mit einem einzigen, sehr schnellen
-Test, der sicherstellt, dass:
-
-- die Startseite lädt (`GET /`)
-- das Backend erreichbar ist (`GET /api/games` antwortet mit Status `200`)
-- der Titel "Games Library" sichtbar ist
-
-## Teil 5 – Regressionstest
-
-Ein Regressionstest stellt sicher, dass eine Änderung an einer Stelle keine bestehende
-Funktionalität an anderer Stelle kaputt macht.
-
-**Aufgabe:**
-1. Führt vor jeder Änderung eure komplette Testsuite aus (Backend: `./mvnw test`,
-   Frontend: `npm run cypress:run`) und haltet das Ergebnis fest (z. B. "22/22 Tests grün").
-2. Nehmt anschliessend eine kleine, von der Lehrperson zugewiesene oder selbst gewählte
-   Änderung am Code vor (z. B. eine Anpassung der Validierungsregel für das Erscheinungsdatum).
-3. Führt die gesamte Testsuite erneut aus. Dokumentiert in `TESTREPORT.md`:
-   - Welche Tests (falls überhaupt) sind neu fehlgeschlagen?
-   - War das Fehlschlagen erwartet (weil sich das Verhalten bewusst geändert hat) oder
-     handelt es sich um eine echte Regression?
-   - Was habt ihr angepasst, damit alle Tests wieder grün sind?
-
-## Teil 6 – Security Test
-
-Testet die Applikation gezielt auf einfache Sicherheitsprobleme:
-
-- **XSS:** Legt über das Formular ein Spiel mit dem Titel `<script>alert(1)</script>` an.
-  Prüft im Browser (Cypress oder manuell), ob der Text als reiner Text angezeigt wird oder
-  ob er als HTML/Script ausgeführt wird. Dokumentiert, warum React hier standardmässig schützt.
-- **Ungültige Eingaben an der API:** Schickt mit einem Tool eurer Wahl (z. B. `curl`, Postman
-  oder ein Backend-Test) unerwartete Werte an `POST /api/games` (z. B. sehr lange Strings,
-  fehlende Felder, falsches JSON) und prüft, dass die API sauber mit `400` statt mit einem
-  Absturz (`500`) reagiert.
-- **CORS:** Prüft in `backend/src/main/java/.../config/CorsConfig.java`, welche Origin erlaubt
-  ist. Versucht (z. B. mit `curl -H "Origin: http://böse-seite.ch"`), ob Anfragen von einer
-  nicht erlaubten Origin abgelehnt werden.
-
-> **Hinweis:** Diese Tests sind teilweise Grey-Box (ihr kennt die Konfiguration und testet
-> gezielt dagegen), teilweise Black-Box (ihr testet nur über die Schnittstelle, ohne den
-> Code zu verändern).
-
-## Teil 7 – Usability- und Accessibility-Test
-
-Diese Testarten lassen sich **nicht automatisieren** und benötigen menschliche Interaktion.
-
-**Usability-Test:**
-Bittet eine Mitschülerin/einen Mitschüler, die App **ohne Erklärung** zu bedienen, während ihr
-zuschaut. Gebt folgende Aufgaben:
-1. "Füge ein neues Spiel hinzu."
-2. "Suche nach einem bestimmten Spiel."
-3. "Sortiere die Liste nach dem neuesten Erscheinungsdatum."
-4. "Lösche ein Spiel wieder."
-
-Protokolliert in `TESTREPORT.md`: Wo zögert die Person? Welche Beschriftung/Icon wird
-missverstanden? Welche Verbesserung würdet ihr vorschlagen?
-
-**Accessibility-Test:**
-Prüft manuell (z. B. mit reiner Tastaturbedienung, Tab-Taste):
-- Ist das Formular (`GameForm`) vollständig ohne Maus bedienbar?
-- Haben alle Bilder (`GameCard`) ein sinnvolles `alt`-Attribut?
-- Haben reine Icon-Buttons (z. B. der Schliessen-Button `X` im Formular) ein zugängliches
-  Label (`aria-label`) für Screenreader?
-- Ist der Kontrast von Text zu Hintergrund ausreichend (Sichtprüfung genügt)?
-
-Haltet eure Beobachtungen mit konkreten Datei-/Zeilenangaben in `TESTREPORT.md` fest.
-
-## Teil 8 – Performance Test (Bonus, freiwillig)
-
-Falls ihr Zeit habt: Messt mit einem Tool eurer Wahl (z. B. Browser-Devtools "Network", oder
-ein einfaches Skript mit mehrfachen `curl`-Aufrufen) die Antwortzeit von `GET /api/games`.
-Erweitert `data.sql` testweise um deutlich mehr Einträge und vergleicht die Antwortzeit vorher/
-nachher. Haltet eure Messwerte kurz fest.
-
-## Teil 9 – Klassifikation & Reflexion
-
-Erstellt am Projekt-Root die Datei `TESTREPORT.md` mit folgendem Inhalt:
-
-1. **Tabelle aller von euch geschriebenen Tests** mit Spalten: Testname, Testart
-   (Unit/Integration/System/Smoke/Regression/Security), Box-Ansatz (White/Black/Grey) und
-   einer kurzen Begründung für die Einordnung in den Box-Ansatz.
-2. Ergebnisse aus Teil 5 (Regressionstest-Protokoll).
-3. Ergebnisse aus Teil 6 (Security-Beobachtungen).
-4. Ergebnisse aus Teil 7 (Usability- und Accessibility-Protokoll).
-5. Optional: Ergebnisse aus Teil 8 (Performance).
-
----
-
-## Abgabe
-
-Reicht folgende Artefakte ein (z. B. als Pull Request oder Zip):
-
-- `backend/src/test/java/ch/diethelm/backend/service/GameServiceTest.java`
-- `backend/src/test/java/ch/diethelm/backend/controller/GameControllerIT.java`
-- `frontend/cypress/e2e/00-smoke.cy.ts`
-- `frontend/cypress/e2e/07-eigene-tests.cy.ts`
-- `TESTREPORT.md`
-
-**Alle bestehenden und neuen Tests müssen beim Abgabezeitpunkt erfolgreich durchlaufen**
-(`./mvnw test` und `npm run cypress:run` liefern keine Fehler).
-
-## Bewertungskriterien
-
-| Kriterium | Gewichtung |
+| Thema | Projekt und Dokumentation |
 |---|---|
-| Korrektheit und Vollständigkeit der Unit- und Integrationstests | 30% |
-| Sinnvolle, eigenständige Erweiterung der E2E-Tests | 20% |
-| Qualität der Security-, Usability- und Accessibility-Untersuchung | 20% |
-| Korrekte und begründete Klassifikation (Box-Ansatz, Testarten) | 20% |
-| Nachvollziehbare Dokumentation im `TESTREPORT.md` | 10% |
+| Teststrategie, Black-Box, Bank-Testprotokoll | [m450-teststrategie](projekte/m450-teststrategie/README.md) |
+| Unit-, Integrations-, Security- und E2E-Tests | [Unit-Tests](projekte/Unit-Tests/README.md), [Testreport](projekte/Unit-Tests/TESTREPORT.md) |
+| CI-Fallstudie: Linting, Jest und mehrere Jobs | [Dokumentation](projekte/Fallstudie-Test/dokumentation-aufgabe-2-3.md), [persönliche Reflexion](projekte/Fallstudie-Test/reflexion-damiano.md) |
+| Frontend-CI, Sharding, Worker und Laufzeitvergleich | [modul-450-ci-testing](projekte/modul-450-ci-testing/README.md), [CI-Dokumentation mit Laufnachweisen](projekte/modul-450-ci-testing/docs/ci-testing.md) |
+| TDD, Integrationstest, JaCoCo und Fehlerbericht | [TDD-und-CI-CD-mit-GitHub-Actions](projekte/TDD-und-CI-CD-mit-GitHub-Actions/README.md) |
 
----
+Der Arbeitsstand unter `backend/`, `frontend/` und `.github/` entspricht dem TDD-Projekt am Commit `d6e889d97f315d73d50d7d2cc97418f9d61acb89`. Sein Code und seine Pipeline wurden unverändert übernommen. Alle fünf Originalprojekte bleiben zusätzlich unter `projekte/` erhalten. Ihre Historien sind über Tags `quellen/<Repositoryname>` erreichbar und im Sammlungsverlauf erhalten. Die unterschiedlichen GamesLibrary-Tests sind noch nicht fachlich zu einer Testsuite zusammengeführt.
 
-*
+## Status der Abgabe
+
+Die fünf Quellstände sind mit dem [Projektauftrag 90.1](unterlagen/90.1_Projektauftrag_Testartefakte_GamesLibrary_5IA23a.pdf) abgeglichen. Es fehlen unter anderem das GamesLibrary-Testkonzept, Controller-Slice-Tests, Postman-Exporte, Reviews und Debugging-Nachweise. Vor der endgültigen Abgabe die [offenen Punkte](ABGABE-CHECKLISTE.md) bearbeiten.
+
+Bestehende Testergebnisse in den Originalberichten sind historische Nachweise. Beim Zusammenstellen wurden die Anwendungstests nicht erneut ausgeführt. Geprüft wurden die Vollständigkeit und die unveränderten Dateiinhalte der übernommenen Projektstände.
+
+## Tests ausführen
+
+Voraussetzungen für den übernommenen Backend-Stand: JDK 26 und Internetzugriff für den mitgelieferten Maven-Wrapper. Die Maven-Version ist in [maven-wrapper.properties](backend/.mvn/wrapper/maven-wrapper.properties) festgelegt; lokal installiertes Maven ist nicht nötig.
+
+PowerShell, aus der Repository-Wurzel:
+
+```powershell
+cd backend
+$env:SPRING_PROFILES_ACTIVE = 'h2'
+.\mvnw.cmd -B clean verify
+```
+
+Linux/macOS:
+
+```bash
+cd backend
+SPRING_PROFILES_ACTIVE=h2 ./mvnw -B clean verify
+```
+
+JaCoCo: `backend/target/site/jacoco/index.html`. Testergebnisse: `backend/target/surefire-reports/`. Für diese Backend-Tests ist kein separat laufender Server nötig. Historische Ergebnisse stehen im [Original-README](projekte/TDD-und-CI-CD-mit-GitHub-Actions/README.md); sie sind kein neuer Testnachweis.
+
+**Noch offen:** Postman-Collection und Umgebung fehlen. Die geforderte Zehn-Minuten-Anleitung für alle Tests ist damit noch nicht vollständig. Frontend-/E2E-Anleitungen stehen in den Originalprojekten.
+
+## Weitere Projekte und CI
+
+Setup und Testbefehle stehen in den jeweiligen Projektdokumentationen. Befehle immer im betreffenden Projektordner ausführen. Die Java-Projekte verlangen laut ihren POM-Dateien Java 26. Die Fallstudien-Pipeline verwendet Node 20, die Frontend-CI Node 22.
+
+Der übernommene Workflow unter `.github/workflows/ci.yml` führt das Backend mit `verify` und H2 aus, lädt JaCoCo hoch und hat einen Deploy-Job mit `needs: test` (derzeit nur Echo). Workflows unter `projekte/<Name>/.github/workflows/` bleiben als Originalnachweise erhalten und laufen dort nicht automatisch. Bisherige CI-Läufe liegen in den Original-Repositories; die neue Pipeline prüft den Arbeitsstand an der Wurzel.
+
+## Dateien und Herkunft
+
+- `projekte/`: vollständige exportierte Projektstände, inklusive versteckter Konfigurationsdateien.
+- `quellen.json`: Repository-URLs, Branches, Commits und Dateianzahlen.
+- `dateien-sha256.json`: SHA-256-Prüfsummen aller übernommenen Projektdateien.
+- `ABGABE-CHECKLISTE.md`: fehlende Unterlagen und noch zu prüfende Anforderungen.
+- `ABGLEICH-SCHLUSSABGABE.md`: vollständiger Anforderungsabgleich und nächste Schritte.
+- `unterlagen/`: Schlussauftrag als PDF.
+- `abgabe/Modul-450-Sammlung.zip`: transportierbare Sammlung mit diesen Dokumenten und allen Projektdateien.
+- `.quellen/`: lokale Git-Klone mit Historie und ursprüngliche Exportarchive; nicht Teil des Abgabe-ZIPs.
+
+## Hilfsmittel
+
+Die Zusammenstellung, der Auftragsabgleich und diese Übersicht wurden mit Codex erstellt. Vorhandene Projektdateien und Historien wurden übernommen; dabei wurde kein neuer Anwendungs- oder Testcode erstellt. Originalreflexionen und Angaben zum bisherigen KI-Einsatz sind erhalten. Diese Aussage bestätigt nicht die Herkunft sämtlicher älterer Codezeilen.
+
+Der Schlussauftrag erlaubt Sprachmodelle für Reviews und Hinweise mit Offenlegung, verbietet aber LLM-generierten Code und Agentennutzung für Code. Das Team muss den bisherigen Einsatz wahrheitsgemäss ergänzen und Unklarheiten zur Zulässigkeit mit der Lehrperson klären.

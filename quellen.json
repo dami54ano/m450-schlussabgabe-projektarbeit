@@ -1,0 +1,42 @@
+[
+  {
+    "repository": "https://github.com/dami54ano/Fallstudie-Test",
+    "branch": "main",
+    "commit": "42632f05fbcfb0f3fc0e99a413be6cb5327beeb7",
+    "path": "projekte/Fallstudie-Test",
+    "files": 36,
+    "collected": "2026-12-08"
+  },
+  {
+    "repository": "https://github.com/dami54ano/m450-teststrategie",
+    "branch": "main",
+    "commit": "53eaca5ca6e24dab093ed4d28c6215e087ceadb9",
+    "path": "projekte/m450-teststrategie",
+    "files": 4,
+    "collected": "2026-12-08"
+  },
+  {
+    "repository": "https://github.com/dami54ano/modul-450-ci-testing",
+    "branch": "main",
+    "commit": "a17f3cd2f0a31d70b7c5b9e4f883a639e889e29c",
+    "path": "projekte/modul-450-ci-testing",
+    "files": 79,
+    "collected": "2026-12-08"
+  },
+  {
+    "repository": "https://github.com/dami54ano/TDD-und-CI-CD-mit-GitHub-Actions",
+    "branch": "main",
+    "commit": "d6e889d97f315d73d50d7d2cc97418f9d61acb89",
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions",
+    "files": 75,
+    "collected": "2026-12-08"
+  },
+  {
+    "repository": "https://github.com/dami54ano/Unit-Tests",
+    "branch": "main",
+    "commit": "bcf88b92b56ba782bff4883093e3c47bbe9ca778",
+    "path": "projekte/Unit-Tests",
+    "files": 72,
+    "collected": "2026-12-08"
+  }
+]

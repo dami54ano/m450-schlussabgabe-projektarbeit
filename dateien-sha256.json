@@ -1,0 +1,1066 @@
+[
+  {
+    "path": "projekte/Fallstudie-Test/.eslintrc.json",
+    "sha256": "677F6C4E85C78D47BFCF9796FA13DA2B95E16DE4EA2B41A5400E5B10F1757750"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/.github/workflows/ci-1.yml-done",
+    "sha256": "8C4791A09A519F9DB983BC98ED6518FEFC7EB98C6877AE6D4845C87EE5131519"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/.github/workflows/ci-2.yml-done",
+    "sha256": "00FCD063DA8A7148A5B3AE8CCCD04443B9BE368A79EF2A0FCAB43E1915606EAE"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/.github/workflows/ci-3.yml",
+    "sha256": "5D1A5720638D09710221BAC64C44CDF78B475545CD5365CC60B43065D97A9D68"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/.gitignore",
+    "sha256": "AE9898CF9002242A630AB7AD8636E1E935903BA599A108505605C4BF515430E9"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/README.md",
+    "sha256": "3E38AAEC0202D504CAD69DB8B9657119AA1BAE5D4378E8795DA9CCA3D7823A5B"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/dokumentation-aufgabe-2-3.md",
+    "sha256": "531A5E06BAE251124060E59FC564827FF4E5D013C62DB3DD902F703289629248"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/jest.config.js",
+    "sha256": "1F3AB202ECF8B97E08AD3E5191AC07050C117FFAADEC3EB638EF6BB6E3D4CE48"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/jest.setup.js",
+    "sha256": "887186F7A47B61B4A77668ACB06DAFA82F010DE39B529E5F55DCC52DE35E2135"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/jsconfig.json",
+    "sha256": "F03487A8BEC8E2EB501A26C6881ABDEED01BEDAD604BA0D5D96D5D5BF23E155C"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/next.config.mjs",
+    "sha256": "7B20780A0A386557E59A5D49ABEB979F589B61C2F3A2AAEFAAFBD7247249ACAC"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/package-lock.json",
+    "sha256": "E789ED4515664AED830D93A78318751787633BD0D90D5571F27DE5C7ABD1EDCC"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/package.json",
+    "sha256": "B824F0DEF2674D7695D55898DA0AA5052084D57AF101F2879E557108412AA68B"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/public/file.svg",
+    "sha256": "2B67812C325C199A02536CDBEEA0C593A72F707D323B72EE3E08DBAB06753BD4"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/public/globe.svg",
+    "sha256": "B614B9BF183925957661AC851498FE1D8029FD43A62FBFED86F9E2624A57E7CF"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/public/next.svg",
+    "sha256": "55995DFAD6ECB4945A1E856DDCA03C5E16AA5BF13FD21B4DF6A74AE79357BCFC"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/public/vercel.svg",
+    "sha256": "F081337B2FEE635B455B63275406A3E7F39D6A014E25AD90DAB5A67E62A12AC4"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/public/window.svg",
+    "sha256": "644768C4AAEB4767BCE293344EEB0C125FB804A94D801440424072202D85E3A1"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/reflexion-damiano.md",
+    "sha256": "A32657F0857DD0628C8AC8CB267DAC74D39684370424FC7ABFEE374A8E8A7CDD"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/src/app/api/addItem/route.js",
+    "sha256": "310BD70B6D434841424D133B95A8D73E4B790C23117BC3F53E55A8B50C54927B"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/src/app/api/data.js",
+    "sha256": "979AD261F55DBB6911777FB765CC5E719AD78239C7098BED052A4DC8C86662A9"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/src/app/api/join/route.js",
+    "sha256": "293CF621DD9B40EA0B9C79717F92E969AA92EA46AD24D8737C202CEFAEA1C28A"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/src/app/api/register/route.js",
+    "sha256": "642165FA0AFD1FE1E0FCE0D13AB024402D270EF4CFA25E880278CFCD6A6BB004"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/src/app/components/Header.js",
+    "sha256": "DAA21DFF3B7E9BE14CA445DC4CB10788043F1AC9AEA8D5D3E4E59F25BD61D5E0"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/src/app/components/Header.module.css",
+    "sha256": "587ABCE4901A1AA56F4624DF1C7F261EDDEB1B3A69430900AB0BFC303D06DFE6"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/src/app/components/Header.test.js",
+    "sha256": "FBB7D0AAB5784B019D06B032A27DFC60929AA6E91F8945FB8954F743D42D4BB4"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/src/app/favicon.ico",
+    "sha256": "2B8AD2D33455A8F736FC3A8EBF8F0BDEA8848AD4C0DB48A2833BD0F9CD775932"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/src/app/fonts/GeistMonoVF.woff",
+    "sha256": "E8B65928F551B17E3D67C3F709721B952C39842D14B00701F9232057FDE73608"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/src/app/fonts/GeistVF.woff",
+    "sha256": "296FAFAFD41304F7C992079054B8AF914DBBD865F32DE97C66D0F613B55755D6"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/src/app/globals.css",
+    "sha256": "AEC1723EF5D78F1B9EF02BE2F78ACCD7C95830A504F1F38503008E73319A48CC"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/src/app/join/page.js",
+    "sha256": "82CDCC5062A407D52D8B71F11D918680144E00B1BBB2E2B3BC7450524B3315A6"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/src/app/layout.js",
+    "sha256": "0A3FD74B9AB8BEE1A440F279ECBBC76D7AA405F93EC0CB5B64A2DE293866CE3C"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/src/app/list/page.js",
+    "sha256": "8AC62AADC8AA181EDD1FF67D3F611EBD2B3ABDB6254FC47BC3DE10D937E5F661"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/src/app/page.js",
+    "sha256": "EFA0F47BFF1523BFF923E978ABA0F07C27E6658A67E26940BB97092F7FCED0CE"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/src/app/page.module.css",
+    "sha256": "539E108FA0EC5E39319A94DD9F84865A26FCE550D6C5E4357C6CA26D470F0858"
+  },
+  {
+    "path": "projekte/Fallstudie-Test/src/app/register/page.js",
+    "sha256": "ACEF5E33EFD30963B1EC06A0C0647045A78D6EAB6468E5AD53DE36338CD0763A"
+  },
+  {
+    "path": "projekte/m450-teststrategie/README.md",
+    "sha256": "040C430E0AF35E9DA1C18E00FFBC7C372701652D6B9F3BEA33EC59353CD80A7F"
+  },
+  {
+    "path": "projekte/m450-teststrategie/bank-testprotokoll.txt",
+    "sha256": "3EDFB9860196B8949A9E33D5BF8242A759410F833BA8813CBC11DCDFB2C7DE1F"
+  },
+  {
+    "path": "projekte/m450-teststrategie/uebung2-blackbox.md",
+    "sha256": "F48EA919C65237FDC685190B69FA758D538DA17AC9EBF79237CA56688853A6E8"
+  },
+  {
+    "path": "projekte/m450-teststrategie/uebung3-bank-software.md",
+    "sha256": "9A9712B5E52609F6146DEBB8C343B432BE1209A1D31DC07835F2F0A278D7B364"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/.github/workflows/ci.yml",
+    "sha256": "3B6EDD06AE7BE3039201F65D809FD83B874C831E348C0430D258A6DD064C408F"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/.gitignore",
+    "sha256": "2D386D3E9FC316A095EB82E08088AB0839003230FCDFB7D9E47937A373760CC3"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/README.md",
+    "sha256": "FB02169171AE7DBC513C3838FDFE17A85021BC6A4A449C4179B3536DF9C429EB"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/TESTREPORT.md",
+    "sha256": "4FB28B5DF5EE89898FAD7F19F842B06931EB1312BB097E9F39B685EDEF5D0714"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/backend/.gitattributes",
+    "sha256": "18BE76F9008AF08719BE1D98D291E1286907AD6DF86E7BD4E2DBED4CE0903FE8"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/backend/.gitignore",
+    "sha256": "9A9E0230C9CB7F94A54A5033D6B204D66287D0C97081EBE4083997670D89398A"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/backend/.mvn/wrapper/maven-wrapper.properties",
+    "sha256": "1F3CF0A7111D2B54736D1F89D7E93F1F143F8B3D5A58A5BB46E3B60B3EEBD931"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/backend/mvnw",
+    "sha256": "CAE96CEF89EBEA3531221F4AE17C23CF8EDF67D00EAE8306D4186AE1BBED4D02"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/backend/mvnw.cmd",
+    "sha256": "46EEDB8419BD14FE70D5BB2916D7B6F51806E51B39D5B76A42610384CA929C1C"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/backend/pom.xml",
+    "sha256": "B3E45AC3D7F9136E46F8081B5D07EE115D5519C58C835738B7960756C45C7B9A"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/backend/src/main/java/ch/diethelm/backend/BackendApplication.java",
+    "sha256": "3A347449BC7A33965A9D365B3AA10A78B7035F019CAE21B42BE554954B2EFE9B"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/backend/src/main/java/ch/diethelm/backend/config/CorsConfig.java",
+    "sha256": "61B79CD932CB18021B76A2A4F0292147896ADE0EE89029FBE882BFDDA3D2F2CD"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/backend/src/main/java/ch/diethelm/backend/config/GlobalExceptionHandler.java",
+    "sha256": "97124F7BA13C981A77B2DCA92789B105CCC62851C588A419C52EA1712CE01716"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/backend/src/main/java/ch/diethelm/backend/controller/GameController.java",
+    "sha256": "9FF65BD3392A34722660C17DABA2E9652090F7265E51330D0F6185687B9DFBA4"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/backend/src/main/java/ch/diethelm/backend/controller/SteamController.java",
+    "sha256": "F3C8F488515DDB463BC165B3105D8350069D42BD2B9AF790CAC0B46A8002D4BC"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/backend/src/main/java/ch/diethelm/backend/model/Game.java",
+    "sha256": "0C72F2529A76529AB80881D0053298041B0583FE47B721A702CE09AA9F1F967E"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/backend/src/main/java/ch/diethelm/backend/repository/GameRepository.java",
+    "sha256": "846FD9C7DEFFABE959CC572F5D44C009717F29BBBC692E2213C8D65C76B66856"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/backend/src/main/java/ch/diethelm/backend/service/GameService.java",
+    "sha256": "6D15B2B74497B92C630C87F9163553326931F0B356534E304F19F56F07994D2E"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/backend/src/main/resources/application.yaml",
+    "sha256": "26830F1D974752BBAAF4008270EDE6A5DC3A8117EF9285ACA7EDB6E84813CF89"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/backend/src/main/resources/data.sql",
+    "sha256": "8D92148E3828207DCFE5A9F562B2E211B01193A4AE239F9E386B33AABAB6BEE2"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/backend/src/test/java/ch/diethelm/backend/BackendApplicationTests.java",
+    "sha256": "BEAB4DC9A2AB6A03185BBCA2083D26ACAEFDDFE602F5B58004CF384D389ACC7B"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/backend/src/test/java/ch/diethelm/backend/controller/GameControllerIT.java",
+    "sha256": "D80D07585CCD1C699F97DF09297342BE4C2DC9D3B68A6F5318F1A539763CB23B"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/backend/src/test/java/ch/diethelm/backend/security/GameSecurityIT.java",
+    "sha256": "CBCD9A26B3992CD2145BD786A615DF7CD8A15EE35CC33630A9A3CC9A37641449"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/backend/src/test/java/ch/diethelm/backend/service/GameServiceTest.java",
+    "sha256": "2800C94E209E9E6E14B722DC536228BEF1AE69DDA35DEB28A85E39194059E102"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/docs/ci-testing.md",
+    "sha256": "9A7D4395116C96CAEA38B704FD3974A51CAA9A6D6B25D2122B6F62FC65BC3F6C"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/.gitignore",
+    "sha256": "4CEFEBFD40D63C9962357383BD087C079048E27435B7B07B5536438EF9DDCD53"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/.nvmrc",
+    "sha256": "12D3A4EFA6646B3ECE4782F70033B9785BF0D167B553C43E22579B031CEA5C4D"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/README.md",
+    "sha256": "4F5F066FC24ABA22A8FE4E565112033F41B23EA640D6058B78D7917A866B2160"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/cypress.config.ts",
+    "sha256": "965B6437A9A2150F9017A927770F8E0265A06AB0F941BF9BB289732036BE1829"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/cypress/e2e/00-smoke.cy.ts",
+    "sha256": "0EFE85DC5769584D6297EC7702CF3C8468F0834B0B24EAF902A69F44C106ADEE"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/cypress/e2e/01-game-list.cy.ts",
+    "sha256": "6B395E2915D2C0963D5398B6417208CB5CADF8E417C07B31A318A4C47F2BBCEB"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/cypress/e2e/02-search.cy.ts",
+    "sha256": "810F7A7D050AF5749C4CE6BCF522E9637638C137B0D7641AE9620944F9626543"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/cypress/e2e/03-sort.cy.ts",
+    "sha256": "2A1F7C76EE8A5E61AFCB4C4E8F4E26D9FEB9FB65F9842CB87A631D1477829FA3"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/cypress/e2e/04-form-validation.cy.ts",
+    "sha256": "BA1AEE9D1D68105B9A6D8E9F3B2FFAD2D99BAA22ACC02DAA0BFA99675B05CC77"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/cypress/e2e/05-crud-games.cy.ts",
+    "sha256": "371F51506A8A8BA767CA1C89041F1EF2BE7F88368BDD86A43F2ED568D6A8463B"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/cypress/e2e/06-steam-import.cy.ts",
+    "sha256": "BA6DC5FC5E3386D769D5E3164E6D7DE7A1752D80D5E00D5ADF93492C2396488A"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/cypress/e2e/07-eigene-tests.cy.ts",
+    "sha256": "F4C1E7A2086726FC888A583661D934229FDE16610DB247D4DF5BEED4442B516D"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/cypress/fixtures/steam-details.json",
+    "sha256": "AD137A603E5C3BCDF885E8C3905B737B04461657B6636D8CC980633206E5C45E"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/cypress/fixtures/steam-search.json",
+    "sha256": "5D8CD9487706DDECC4B85CBDEDDDD9D20E7E99C0DE2FD53346F530FA75D01BBA"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/cypress/support/commands.ts",
+    "sha256": "77B8DBF348FDB07BCB1193131905CD443710B7BF492289E565A2247971A9086D"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/cypress/support/e2e.ts",
+    "sha256": "1CE04082F5127D5548B9D65D3C1C7A01B240F12CFD00C56289360818BBF00E1D"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/cypress/tsconfig.json",
+    "sha256": "BD6FFF55B28BC0CD3AD35213BD4E158DAFF72E272E7715CB1AADEE48B39A4585"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/package-lock.json",
+    "sha256": "D3FF8F0F9D486ED6CE315805FE7A112E5745E8389B274CCBFB61F3477763EF4E"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/package.json",
+    "sha256": "CAC85ACA2B01E975530DB5E9A35C7831F3F9C69FECFD36B100B3E948FE9A406A"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/public/favicon.ico",
+    "sha256": "3D10F7DA6C603178340081668C4AC5B3AE9743CA9A262AB0FCD312FBB9F48BDD"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/public/index.html",
+    "sha256": "4575D1D2E358463698FDBA70CDF7DF56418F8A6F17D26A4BD35CAA26B3033344"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/public/logo192.png",
+    "sha256": "C386396EC70DB3608075B5FBFAAC4AB1CCAA86BA05A68AB393EC551EB66C3E00"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/public/logo512.png",
+    "sha256": "9EA4F4DA7050C0CC408926F6A39C253624E9BABB1D43C7977CD821445A60B461"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/public/manifest.json",
+    "sha256": "33FDB99CC2CD3AD8E1815B18B7005EB3F58048990D80EE7C73AED28AB69A4E19"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/public/robots.txt",
+    "sha256": "E5AB0D231EEB01B4A982D1C79A6729CAC9797AD15A69247E4F28BA6AFC149B4C"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/scripts/check-build.cjs",
+    "sha256": "1A16A6FCAB4C4075FC60173B0B389DBE4B4434352C0C0390161C0CA8A62B5D08"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/scripts/test-shard.cjs",
+    "sha256": "446A7C23EE1219B7D98C0CA36A287B92DBA348A3B0486714B0865CF85E3DE5E9"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/App.css",
+    "sha256": "600FD287E4D0A9DA14277AB5AF7987B4D3A0892BF212FE781497EF69AEADA27D"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/App.test.tsx",
+    "sha256": "13492D3266D6A83B9EF294E9C8AF1ADCAC4C9488FF486A9F8117210AA9705AF3"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/App.tsx",
+    "sha256": "B004CA4E6C972BF011385B1DB90040AE2D56BB20EFCE0C817B24CC3E3AEA6798"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/api/gameApi.ts",
+    "sha256": "836F077DC0A4D2F023B165A7835A04138ABB8F9E41648F00EEDF322AA8E27436"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/api/steamApi.ts",
+    "sha256": "CE6417920A6CD963A51D2D1F102C7F9B6457AE24757540E068D290BA8C383935"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/components/GameCard/GameCard.css",
+    "sha256": "E8336746C151CE4CDA0D53B7783515FB675A1722F84286DB4FF28B48FE713D7A"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/components/GameCard/GameCard.test.tsx",
+    "sha256": "C50C12ABB61CD687C72603255537247B93AF06841E9071E2B897ABA026025A1C"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/components/GameCard/GameCard.tsx",
+    "sha256": "C1AF03B998AC10ED414E2B972184AF7E48D4F628C3C6D2192B7722EB5F19DA97"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/components/GameForm/GameForm.css",
+    "sha256": "5CB4E68F475BAC660ADEA592750AF49E5638DB2654B58C3A6AF656A2F1086F23"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/components/GameForm/GameForm.tsx",
+    "sha256": "7AA90FCB158028A95DB126227B9D36C7FF5CF7C40C44F6CD5F73B2D26CF2D1D7"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/components/GameList/GameList.css",
+    "sha256": "11C82AFE1C22817BF07B826A47F71BC5210003EF9D9138C98E010049269BB7C6"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/components/GameList/GameList.tsx",
+    "sha256": "8A7D7D489F40ECD62E4D5EA7C4A2E0762D5E3043DAD89CC67C5D227F1BE56746"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/components/SearchBar/SearchBar.css",
+    "sha256": "60AA5D304FF479A39ED2B9FA3172492269426CBC2F5A6316DD1662FB7C2576B4"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/components/SearchBar/SearchBar.test.tsx",
+    "sha256": "4CF91A7D0F5D5CB3CC78C017DB0436841D393ECE44459C67AD6ABD75B0918C5F"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/components/SearchBar/SearchBar.tsx",
+    "sha256": "EEFA402668521FEDE1CFB06826FE681285FA162621D407E6C62CFA7D08DBC15F"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/hooks/useGames.ts",
+    "sha256": "032CB51E063B819B5646CFFA9F78FCE99991D1CEFC85DC8A16BD39A969C02A22"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/index.css",
+    "sha256": "0783A8D15B7C26A11D1286ACCF5026F3C1F8D52A17E30C4D0CFD75E146CD1E16"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/index.tsx",
+    "sha256": "22F27261F7DA51C7BF64CEE599C92708C0FED040BBD239E61F7D3AAD4570E211"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/logo.svg",
+    "sha256": "6000B0E9B0B05B3F112DE04F0D039768A1DB63588FF9B6EF7099DBD71632F383"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/pages/HomePage/HomePage.css",
+    "sha256": "1784B7C64A7E35D6099B5A641D119219BC1C6726445CAC771CE340BECCD2D61C"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/pages/HomePage/HomePage.tsx",
+    "sha256": "5626080B1818A71B0A2BFB63D380080D9DE0C3918835546385B4790A51B3C487"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/react-app-env.d.ts",
+    "sha256": "BA027B6F18800B0303AA700E73D8CBFFEEFD5DF864DF6BE460F5BAD437FDC61C"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/reportWebVitals.ts",
+    "sha256": "DE99FE431972368A2CADDEB899A538792356C5EE633DE87B33A0FCB31D82230F"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/setupTests.ts",
+    "sha256": "C630B70E0F17B0FDDF547079FD2EC64E6D677252588037F873F1008F307F49B9"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/src/types/Game.ts",
+    "sha256": "B05281DC0929009604323AA5B920AAF7529BF124D4DD0FEBC41746DF63BCB755"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/frontend/tsconfig.json",
+    "sha256": "01DE5C9DDB9DF52B7A126403FA3EBE7A217D3C897D8A34434F5C6E152A8123D7"
+  },
+  {
+    "path": "projekte/modul-450-ci-testing/testtypen_260817-7f51b2d0.html",
+    "sha256": "04991EAD9698C60054E497993FE765E96CC7E051B4F354B56C6A1BA730391175"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/.github/ISSUE_TEMPLATE/bug.md",
+    "sha256": "C204C85B431553605E8D821A39278BE23AC250AD08B360B90903E35E83EA3671"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/.github/workflows/ci.yml",
+    "sha256": "13DFEB8F588E97E80CB3515803C5A8FCE2D823E032C585EEFA1FABA820AA67BC"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/.gitignore",
+    "sha256": "2D386D3E9FC316A095EB82E08088AB0839003230FCDFB7D9E47937A373760CC3"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/README.md",
+    "sha256": "C67EE5C2BB8A2EEAD1A6C8F7585D5AC02D3AA8E9CF726B15B04D371CB1981E55"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/backend/.gitattributes",
+    "sha256": "18BE76F9008AF08719BE1D98D291E1286907AD6DF86E7BD4E2DBED4CE0903FE8"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/backend/.gitignore",
+    "sha256": "9A9E0230C9CB7F94A54A5033D6B204D66287D0C97081EBE4083997670D89398A"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/backend/.mvn/wrapper/maven-wrapper.properties",
+    "sha256": "1F3CF0A7111D2B54736D1F89D7E93F1F143F8B3D5A58A5BB46E3B60B3EEBD931"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/backend/mvnw",
+    "sha256": "CAE96CEF89EBEA3531221F4AE17C23CF8EDF67D00EAE8306D4186AE1BBED4D02"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/backend/mvnw.cmd",
+    "sha256": "46EEDB8419BD14FE70D5BB2916D7B6F51806E51B39D5B76A42610384CA929C1C"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/backend/pom.xml",
+    "sha256": "1F9E4A4E0C2EE6AB87A53440A307EB1A3AC84699638D90602D0A66216521E67E"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/backend/src/main/java/ch/diethelm/backend/BackendApplication.java",
+    "sha256": "3A347449BC7A33965A9D365B3AA10A78B7035F019CAE21B42BE554954B2EFE9B"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/backend/src/main/java/ch/diethelm/backend/config/CorsConfig.java",
+    "sha256": "61B79CD932CB18021B76A2A4F0292147896ADE0EE89029FBE882BFDDA3D2F2CD"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/backend/src/main/java/ch/diethelm/backend/config/GlobalExceptionHandler.java",
+    "sha256": "64E0F6277DC8CAE52CC887E1E39D9E422DFFE53627A581D7A92026E1E5B2C970"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/backend/src/main/java/ch/diethelm/backend/controller/GameController.java",
+    "sha256": "9FF65BD3392A34722660C17DABA2E9652090F7265E51330D0F6185687B9DFBA4"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/backend/src/main/java/ch/diethelm/backend/controller/SteamController.java",
+    "sha256": "F3C8F488515DDB463BC165B3105D8350069D42BD2B9AF790CAC0B46A8002D4BC"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/backend/src/main/java/ch/diethelm/backend/model/Game.java",
+    "sha256": "0C72F2529A76529AB80881D0053298041B0583FE47B721A702CE09AA9F1F967E"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/backend/src/main/java/ch/diethelm/backend/repository/GameRepository.java",
+    "sha256": "846FD9C7DEFFABE959CC572F5D44C009717F29BBBC692E2213C8D65C76B66856"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/backend/src/main/java/ch/diethelm/backend/service/GameBadges.java",
+    "sha256": "121116949E2FAEFAC5598CFAD07FBEEDE072BD1DF8461AC5F21DC8B6F7045917"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/backend/src/main/java/ch/diethelm/backend/service/GameService.java",
+    "sha256": "6D15B2B74497B92C630C87F9163553326931F0B356534E304F19F56F07994D2E"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/backend/src/main/java/ch/diethelm/backend/service/TitleNormalizer.java",
+    "sha256": "CF0A4CAF96E44205224D6E58F4058A4DF37C15F7053DDBE74E3AF51C9DD7C582"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/backend/src/main/resources/application.yaml",
+    "sha256": "26830F1D974752BBAAF4008270EDE6A5DC3A8117EF9285ACA7EDB6E84813CF89"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/backend/src/main/resources/data.sql",
+    "sha256": "8D92148E3828207DCFE5A9F562B2E211B01193A4AE239F9E386B33AABAB6BEE2"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/backend/src/test/java/ch/diethelm/backend/BackendApplicationTests.java",
+    "sha256": "BEAB4DC9A2AB6A03185BBCA2083D26ACAEFDDFE602F5B58004CF384D389ACC7B"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/backend/src/test/java/ch/diethelm/backend/controller/GameApiIntegrationTest.java",
+    "sha256": "2673896B36F554C0E6F4688126C484268D8F5A250D5DD8D2A6A77AF0671E7984"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/backend/src/test/java/ch/diethelm/backend/service/GameBadgesTest.java",
+    "sha256": "D1EEEA09EC045D7A6BC44854BF1E15DACFF90664F6F232D8924B99C948199989"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/backend/src/test/java/ch/diethelm/backend/service/GameServiceTest.java",
+    "sha256": "0A3E97105C4DE79BA233E20E375C74CEBBD8D5FDD568337F8B8B08BBFBEAD4BB"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/backend/src/test/java/ch/diethelm/backend/service/TitleNormalizerTest.java",
+    "sha256": "2C9CFD7EA4EBC42B7D1D91F94A079AB1EB0E62CC41D9753896BDC96D4D9F7AF1"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/backend/src/test/resources/application-h2.yaml",
+    "sha256": "7F69720C3D12D74CEC2969FE3739FF561B883A97829A6FE1D02C1C3A76538F82"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/.gitignore",
+    "sha256": "4CEFEBFD40D63C9962357383BD087C079048E27435B7B07B5536438EF9DDCD53"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/README.md",
+    "sha256": "4F5F066FC24ABA22A8FE4E565112033F41B23EA640D6058B78D7917A866B2160"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/cypress.config.ts",
+    "sha256": "965B6437A9A2150F9017A927770F8E0265A06AB0F941BF9BB289732036BE1829"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/cypress/e2e/01-game-list.cy.ts",
+    "sha256": "6B395E2915D2C0963D5398B6417208CB5CADF8E417C07B31A318A4C47F2BBCEB"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/cypress/e2e/02-search.cy.ts",
+    "sha256": "810F7A7D050AF5749C4CE6BCF522E9637638C137B0D7641AE9620944F9626543"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/cypress/e2e/03-sort.cy.ts",
+    "sha256": "2A1F7C76EE8A5E61AFCB4C4E8F4E26D9FEB9FB65F9842CB87A631D1477829FA3"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/cypress/e2e/04-form-validation.cy.ts",
+    "sha256": "BA1AEE9D1D68105B9A6D8E9F3B2FFAD2D99BAA22ACC02DAA0BFA99675B05CC77"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/cypress/e2e/05-crud-games.cy.ts",
+    "sha256": "371F51506A8A8BA767CA1C89041F1EF2BE7F88368BDD86A43F2ED568D6A8463B"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/cypress/e2e/06-steam-import.cy.ts",
+    "sha256": "BA6DC5FC5E3386D769D5E3164E6D7DE7A1752D80D5E00D5ADF93492C2396488A"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/cypress/fixtures/steam-details.json",
+    "sha256": "AD137A603E5C3BCDF885E8C3905B737B04461657B6636D8CC980633206E5C45E"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/cypress/fixtures/steam-search.json",
+    "sha256": "5D8CD9487706DDECC4B85CBDEDDDD9D20E7E99C0DE2FD53346F530FA75D01BBA"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/cypress/support/commands.ts",
+    "sha256": "77B8DBF348FDB07BCB1193131905CD443710B7BF492289E565A2247971A9086D"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/cypress/support/e2e.ts",
+    "sha256": "1CE04082F5127D5548B9D65D3C1C7A01B240F12CFD00C56289360818BBF00E1D"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/cypress/tsconfig.json",
+    "sha256": "BD6FFF55B28BC0CD3AD35213BD4E158DAFF72E272E7715CB1AADEE48B39A4585"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/package-lock.json",
+    "sha256": "181FA29DC7AF5F8871F33C272CA9C7CFC1026897A7FFBBA0335EA7C59E27B2A3"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/package.json",
+    "sha256": "CD6DE4BE23E82C2DE0592CEC33AD288F297CC0C0366D357B29AB7888AC850127"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/public/favicon.ico",
+    "sha256": "3D10F7DA6C603178340081668C4AC5B3AE9743CA9A262AB0FCD312FBB9F48BDD"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/public/index.html",
+    "sha256": "4575D1D2E358463698FDBA70CDF7DF56418F8A6F17D26A4BD35CAA26B3033344"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/public/logo192.png",
+    "sha256": "C386396EC70DB3608075B5FBFAAC4AB1CCAA86BA05A68AB393EC551EB66C3E00"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/public/logo512.png",
+    "sha256": "9EA4F4DA7050C0CC408926F6A39C253624E9BABB1D43C7977CD821445A60B461"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/public/manifest.json",
+    "sha256": "33FDB99CC2CD3AD8E1815B18B7005EB3F58048990D80EE7C73AED28AB69A4E19"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/public/robots.txt",
+    "sha256": "E5AB0D231EEB01B4A982D1C79A6729CAC9797AD15A69247E4F28BA6AFC149B4C"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/src/App.css",
+    "sha256": "600FD287E4D0A9DA14277AB5AF7987B4D3A0892BF212FE781497EF69AEADA27D"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/src/App.test.tsx",
+    "sha256": "35C28CE6EFD959AEAEF5EA3D707C6CF01ECC57CC05DBF2A09E2F23B16F091B94"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/src/App.tsx",
+    "sha256": "B004CA4E6C972BF011385B1DB90040AE2D56BB20EFCE0C817B24CC3E3AEA6798"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/src/api/gameApi.ts",
+    "sha256": "836F077DC0A4D2F023B165A7835A04138ABB8F9E41648F00EEDF322AA8E27436"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/src/api/steamApi.ts",
+    "sha256": "CE6417920A6CD963A51D2D1F102C7F9B6457AE24757540E068D290BA8C383935"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/src/components/GameCard/GameCard.css",
+    "sha256": "E8336746C151CE4CDA0D53B7783515FB675A1722F84286DB4FF28B48FE713D7A"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/src/components/GameCard/GameCard.tsx",
+    "sha256": "C1AF03B998AC10ED414E2B972184AF7E48D4F628C3C6D2192B7722EB5F19DA97"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/src/components/GameForm/GameForm.css",
+    "sha256": "5CB4E68F475BAC660ADEA592750AF49E5638DB2654B58C3A6AF656A2F1086F23"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/src/components/GameForm/GameForm.tsx",
+    "sha256": "E9C3B303C1B92DBA9195F621D6B12D43A750AA19E9CEFB08EF2C1A2CCDC0F205"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/src/components/GameList/GameList.css",
+    "sha256": "11C82AFE1C22817BF07B826A47F71BC5210003EF9D9138C98E010049269BB7C6"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/src/components/GameList/GameList.tsx",
+    "sha256": "8A7D7D489F40ECD62E4D5EA7C4A2E0762D5E3043DAD89CC67C5D227F1BE56746"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/src/components/SearchBar/SearchBar.css",
+    "sha256": "60AA5D304FF479A39ED2B9FA3172492269426CBC2F5A6316DD1662FB7C2576B4"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/src/components/SearchBar/SearchBar.tsx",
+    "sha256": "EEFA402668521FEDE1CFB06826FE681285FA162621D407E6C62CFA7D08DBC15F"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/src/hooks/useGames.ts",
+    "sha256": "032CB51E063B819B5646CFFA9F78FCE99991D1CEFC85DC8A16BD39A969C02A22"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/src/index.css",
+    "sha256": "0783A8D15B7C26A11D1286ACCF5026F3C1F8D52A17E30C4D0CFD75E146CD1E16"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/src/index.tsx",
+    "sha256": "22F27261F7DA51C7BF64CEE599C92708C0FED040BBD239E61F7D3AAD4570E211"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/src/logo.svg",
+    "sha256": "6000B0E9B0B05B3F112DE04F0D039768A1DB63588FF9B6EF7099DBD71632F383"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/src/pages/HomePage/HomePage.css",
+    "sha256": "1784B7C64A7E35D6099B5A641D119219BC1C6726445CAC771CE340BECCD2D61C"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/src/pages/HomePage/HomePage.tsx",
+    "sha256": "5626080B1818A71B0A2BFB63D380080D9DE0C3918835546385B4790A51B3C487"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/src/react-app-env.d.ts",
+    "sha256": "BA027B6F18800B0303AA700E73D8CBFFEEFD5DF864DF6BE460F5BAD437FDC61C"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/src/reportWebVitals.ts",
+    "sha256": "DE99FE431972368A2CADDEB899A538792356C5EE633DE87B33A0FCB31D82230F"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/src/setupTests.ts",
+    "sha256": "C630B70E0F17B0FDDF547079FD2EC64E6D677252588037F873F1008F307F49B9"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/src/types/Game.ts",
+    "sha256": "B05281DC0929009604323AA5B920AAF7529BF124D4DD0FEBC41746DF63BCB755"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/frontend/tsconfig.json",
+    "sha256": "01DE5C9DDB9DF52B7A126403FA3EBE7A217D3C897D8A34434F5C6E152A8123D7"
+  },
+  {
+    "path": "projekte/TDD-und-CI-CD-mit-GitHub-Actions/testtypen_260817-7f51b2d0.html",
+    "sha256": "04991EAD9698C60054E497993FE765E96CC7E051B4F354B56C6A1BA730391175"
+  },
+  {
+    "path": "projekte/Unit-Tests/.gitignore",
+    "sha256": "2D386D3E9FC316A095EB82E08088AB0839003230FCDFB7D9E47937A373760CC3"
+  },
+  {
+    "path": "projekte/Unit-Tests/README.md",
+    "sha256": "F95D54CC28BF08EF715704780FB996117BD10B71EA17EBF3B10A3800B326CCF5"
+  },
+  {
+    "path": "projekte/Unit-Tests/TESTREPORT.md",
+    "sha256": "4FB28B5DF5EE89898FAD7F19F842B06931EB1312BB097E9F39B685EDEF5D0714"
+  },
+  {
+    "path": "projekte/Unit-Tests/backend/.gitattributes",
+    "sha256": "18BE76F9008AF08719BE1D98D291E1286907AD6DF86E7BD4E2DBED4CE0903FE8"
+  },
+  {
+    "path": "projekte/Unit-Tests/backend/.gitignore",
+    "sha256": "9A9E0230C9CB7F94A54A5033D6B204D66287D0C97081EBE4083997670D89398A"
+  },
+  {
+    "path": "projekte/Unit-Tests/backend/.mvn/wrapper/maven-wrapper.properties",
+    "sha256": "1F3CF0A7111D2B54736D1F89D7E93F1F143F8B3D5A58A5BB46E3B60B3EEBD931"
+  },
+  {
+    "path": "projekte/Unit-Tests/backend/mvnw",
+    "sha256": "CAE96CEF89EBEA3531221F4AE17C23CF8EDF67D00EAE8306D4186AE1BBED4D02"
+  },
+  {
+    "path": "projekte/Unit-Tests/backend/mvnw.cmd",
+    "sha256": "46EEDB8419BD14FE70D5BB2916D7B6F51806E51B39D5B76A42610384CA929C1C"
+  },
+  {
+    "path": "projekte/Unit-Tests/backend/pom.xml",
+    "sha256": "B3E45AC3D7F9136E46F8081B5D07EE115D5519C58C835738B7960756C45C7B9A"
+  },
+  {
+    "path": "projekte/Unit-Tests/backend/src/main/java/ch/diethelm/backend/BackendApplication.java",
+    "sha256": "3A347449BC7A33965A9D365B3AA10A78B7035F019CAE21B42BE554954B2EFE9B"
+  },
+  {
+    "path": "projekte/Unit-Tests/backend/src/main/java/ch/diethelm/backend/config/CorsConfig.java",
+    "sha256": "61B79CD932CB18021B76A2A4F0292147896ADE0EE89029FBE882BFDDA3D2F2CD"
+  },
+  {
+    "path": "projekte/Unit-Tests/backend/src/main/java/ch/diethelm/backend/config/GlobalExceptionHandler.java",
+    "sha256": "97124F7BA13C981A77B2DCA92789B105CCC62851C588A419C52EA1712CE01716"
+  },
+  {
+    "path": "projekte/Unit-Tests/backend/src/main/java/ch/diethelm/backend/controller/GameController.java",
+    "sha256": "9FF65BD3392A34722660C17DABA2E9652090F7265E51330D0F6185687B9DFBA4"
+  },
+  {
+    "path": "projekte/Unit-Tests/backend/src/main/java/ch/diethelm/backend/controller/SteamController.java",
+    "sha256": "F3C8F488515DDB463BC165B3105D8350069D42BD2B9AF790CAC0B46A8002D4BC"
+  },
+  {
+    "path": "projekte/Unit-Tests/backend/src/main/java/ch/diethelm/backend/model/Game.java",
+    "sha256": "0C72F2529A76529AB80881D0053298041B0583FE47B721A702CE09AA9F1F967E"
+  },
+  {
+    "path": "projekte/Unit-Tests/backend/src/main/java/ch/diethelm/backend/repository/GameRepository.java",
+    "sha256": "846FD9C7DEFFABE959CC572F5D44C009717F29BBBC692E2213C8D65C76B66856"
+  },
+  {
+    "path": "projekte/Unit-Tests/backend/src/main/java/ch/diethelm/backend/service/GameService.java",
+    "sha256": "6D15B2B74497B92C630C87F9163553326931F0B356534E304F19F56F07994D2E"
+  },
+  {
+    "path": "projekte/Unit-Tests/backend/src/main/resources/application.yaml",
+    "sha256": "26830F1D974752BBAAF4008270EDE6A5DC3A8117EF9285ACA7EDB6E84813CF89"
+  },
+  {
+    "path": "projekte/Unit-Tests/backend/src/main/resources/data.sql",
+    "sha256": "8D92148E3828207DCFE5A9F562B2E211B01193A4AE239F9E386B33AABAB6BEE2"
+  },
+  {
+    "path": "projekte/Unit-Tests/backend/src/test/java/ch/diethelm/backend/BackendApplicationTests.java",
+    "sha256": "BEAB4DC9A2AB6A03185BBCA2083D26ACAEFDDFE602F5B58004CF384D389ACC7B"
+  },
+  {
+    "path": "projekte/Unit-Tests/backend/src/test/java/ch/diethelm/backend/controller/GameControllerIT.java",
+    "sha256": "D80D07585CCD1C699F97DF09297342BE4C2DC9D3B68A6F5318F1A539763CB23B"
+  },
+  {
+    "path": "projekte/Unit-Tests/backend/src/test/java/ch/diethelm/backend/security/GameSecurityIT.java",
+    "sha256": "CBCD9A26B3992CD2145BD786A615DF7CD8A15EE35CC33630A9A3CC9A37641449"
+  },
+  {
+    "path": "projekte/Unit-Tests/backend/src/test/java/ch/diethelm/backend/service/GameServiceTest.java",
+    "sha256": "2800C94E209E9E6E14B722DC536228BEF1AE69DDA35DEB28A85E39194059E102"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/.gitignore",
+    "sha256": "4CEFEBFD40D63C9962357383BD087C079048E27435B7B07B5536438EF9DDCD53"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/README.md",
+    "sha256": "4F5F066FC24ABA22A8FE4E565112033F41B23EA640D6058B78D7917A866B2160"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/cypress.config.ts",
+    "sha256": "965B6437A9A2150F9017A927770F8E0265A06AB0F941BF9BB289732036BE1829"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/cypress/e2e/00-smoke.cy.ts",
+    "sha256": "0EFE85DC5769584D6297EC7702CF3C8468F0834B0B24EAF902A69F44C106ADEE"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/cypress/e2e/01-game-list.cy.ts",
+    "sha256": "6B395E2915D2C0963D5398B6417208CB5CADF8E417C07B31A318A4C47F2BBCEB"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/cypress/e2e/02-search.cy.ts",
+    "sha256": "810F7A7D050AF5749C4CE6BCF522E9637638C137B0D7641AE9620944F9626543"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/cypress/e2e/03-sort.cy.ts",
+    "sha256": "2A1F7C76EE8A5E61AFCB4C4E8F4E26D9FEB9FB65F9842CB87A631D1477829FA3"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/cypress/e2e/04-form-validation.cy.ts",
+    "sha256": "BA1AEE9D1D68105B9A6D8E9F3B2FFAD2D99BAA22ACC02DAA0BFA99675B05CC77"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/cypress/e2e/05-crud-games.cy.ts",
+    "sha256": "371F51506A8A8BA767CA1C89041F1EF2BE7F88368BDD86A43F2ED568D6A8463B"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/cypress/e2e/06-steam-import.cy.ts",
+    "sha256": "BA6DC5FC5E3386D769D5E3164E6D7DE7A1752D80D5E00D5ADF93492C2396488A"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/cypress/e2e/07-eigene-tests.cy.ts",
+    "sha256": "F4C1E7A2086726FC888A583661D934229FDE16610DB247D4DF5BEED4442B516D"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/cypress/fixtures/steam-details.json",
+    "sha256": "AD137A603E5C3BCDF885E8C3905B737B04461657B6636D8CC980633206E5C45E"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/cypress/fixtures/steam-search.json",
+    "sha256": "5D8CD9487706DDECC4B85CBDEDDDD9D20E7E99C0DE2FD53346F530FA75D01BBA"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/cypress/support/commands.ts",
+    "sha256": "77B8DBF348FDB07BCB1193131905CD443710B7BF492289E565A2247971A9086D"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/cypress/support/e2e.ts",
+    "sha256": "1CE04082F5127D5548B9D65D3C1C7A01B240F12CFD00C56289360818BBF00E1D"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/cypress/tsconfig.json",
+    "sha256": "BD6FFF55B28BC0CD3AD35213BD4E158DAFF72E272E7715CB1AADEE48B39A4585"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/package-lock.json",
+    "sha256": "181FA29DC7AF5F8871F33C272CA9C7CFC1026897A7FFBBA0335EA7C59E27B2A3"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/package.json",
+    "sha256": "CD6DE4BE23E82C2DE0592CEC33AD288F297CC0C0366D357B29AB7888AC850127"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/public/favicon.ico",
+    "sha256": "3D10F7DA6C603178340081668C4AC5B3AE9743CA9A262AB0FCD312FBB9F48BDD"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/public/index.html",
+    "sha256": "4575D1D2E358463698FDBA70CDF7DF56418F8A6F17D26A4BD35CAA26B3033344"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/public/logo192.png",
+    "sha256": "C386396EC70DB3608075B5FBFAAC4AB1CCAA86BA05A68AB393EC551EB66C3E00"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/public/logo512.png",
+    "sha256": "9EA4F4DA7050C0CC408926F6A39C253624E9BABB1D43C7977CD821445A60B461"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/public/manifest.json",
+    "sha256": "33FDB99CC2CD3AD8E1815B18B7005EB3F58048990D80EE7C73AED28AB69A4E19"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/public/robots.txt",
+    "sha256": "E5AB0D231EEB01B4A982D1C79A6729CAC9797AD15A69247E4F28BA6AFC149B4C"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/src/App.css",
+    "sha256": "600FD287E4D0A9DA14277AB5AF7987B4D3A0892BF212FE781497EF69AEADA27D"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/src/App.test.tsx",
+    "sha256": "35C28CE6EFD959AEAEF5EA3D707C6CF01ECC57CC05DBF2A09E2F23B16F091B94"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/src/App.tsx",
+    "sha256": "B004CA4E6C972BF011385B1DB90040AE2D56BB20EFCE0C817B24CC3E3AEA6798"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/src/api/gameApi.ts",
+    "sha256": "836F077DC0A4D2F023B165A7835A04138ABB8F9E41648F00EEDF322AA8E27436"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/src/api/steamApi.ts",
+    "sha256": "CE6417920A6CD963A51D2D1F102C7F9B6457AE24757540E068D290BA8C383935"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/src/components/GameCard/GameCard.css",
+    "sha256": "E8336746C151CE4CDA0D53B7783515FB675A1722F84286DB4FF28B48FE713D7A"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/src/components/GameCard/GameCard.tsx",
+    "sha256": "C1AF03B998AC10ED414E2B972184AF7E48D4F628C3C6D2192B7722EB5F19DA97"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/src/components/GameForm/GameForm.css",
+    "sha256": "5CB4E68F475BAC660ADEA592750AF49E5638DB2654B58C3A6AF656A2F1086F23"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/src/components/GameForm/GameForm.tsx",
+    "sha256": "7AA90FCB158028A95DB126227B9D36C7FF5CF7C40C44F6CD5F73B2D26CF2D1D7"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/src/components/GameList/GameList.css",
+    "sha256": "11C82AFE1C22817BF07B826A47F71BC5210003EF9D9138C98E010049269BB7C6"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/src/components/GameList/GameList.tsx",
+    "sha256": "8A7D7D489F40ECD62E4D5EA7C4A2E0762D5E3043DAD89CC67C5D227F1BE56746"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/src/components/SearchBar/SearchBar.css",
+    "sha256": "60AA5D304FF479A39ED2B9FA3172492269426CBC2F5A6316DD1662FB7C2576B4"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/src/components/SearchBar/SearchBar.tsx",
+    "sha256": "EEFA402668521FEDE1CFB06826FE681285FA162621D407E6C62CFA7D08DBC15F"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/src/hooks/useGames.ts",
+    "sha256": "032CB51E063B819B5646CFFA9F78FCE99991D1CEFC85DC8A16BD39A969C02A22"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/src/index.css",
+    "sha256": "0783A8D15B7C26A11D1286ACCF5026F3C1F8D52A17E30C4D0CFD75E146CD1E16"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/src/index.tsx",
+    "sha256": "22F27261F7DA51C7BF64CEE599C92708C0FED040BBD239E61F7D3AAD4570E211"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/src/logo.svg",
+    "sha256": "6000B0E9B0B05B3F112DE04F0D039768A1DB63588FF9B6EF7099DBD71632F383"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/src/pages/HomePage/HomePage.css",
+    "sha256": "1784B7C64A7E35D6099B5A641D119219BC1C6726445CAC771CE340BECCD2D61C"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/src/pages/HomePage/HomePage.tsx",
+    "sha256": "5626080B1818A71B0A2BFB63D380080D9DE0C3918835546385B4790A51B3C487"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/src/react-app-env.d.ts",
+    "sha256": "BA027B6F18800B0303AA700E73D8CBFFEEFD5DF864DF6BE460F5BAD437FDC61C"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/src/reportWebVitals.ts",
+    "sha256": "DE99FE431972368A2CADDEB899A538792356C5EE633DE87B33A0FCB31D82230F"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/src/setupTests.ts",
+    "sha256": "C630B70E0F17B0FDDF547079FD2EC64E6D677252588037F873F1008F307F49B9"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/src/types/Game.ts",
+    "sha256": "B05281DC0929009604323AA5B920AAF7529BF124D4DD0FEBC41746DF63BCB755"
+  },
+  {
+    "path": "projekte/Unit-Tests/frontend/tsconfig.json",
+    "sha256": "01DE5C9DDB9DF52B7A126403FA3EBE7A217D3C897D8A34434F5C6E152A8123D7"
+  },
+  {
+    "path": "projekte/Unit-Tests/testtypen_260817-7f51b2d0.html",
+    "sha256": "04991EAD9698C60054E497993FE765E96CC7E051B4F354B56C6A1BA730391175"
+  }
+]

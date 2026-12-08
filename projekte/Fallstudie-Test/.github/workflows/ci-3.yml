@@ -1,0 +1,51 @@
+name: CI 3 - parallel quality checks
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Show checkout step
+        run: 'echo "Lint job: checking out repository"'
+      - uses: actions/checkout@v4
+      - name: Show Node.js setup step
+        run: 'echo "Lint job: setting up Node.js 20"'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - name: Show dependency installation step
+        run: 'echo "Lint job: installing dependencies"'
+      - run: npm ci --legacy-peer-deps
+      - name: Show lint step
+        run: 'echo "Lint job: running ESLint"'
+      - run: npm run lint
+
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Show checkout step
+        run: 'echo "Test job: checking out repository"'
+      - uses: actions/checkout@v4
+      - name: Show Node.js setup step
+        run: 'echo "Test job: setting up Node.js 20"'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - name: Show dependency installation step
+        run: 'echo "Test job: installing dependencies"'
+      - run: npm ci --legacy-peer-deps
+      - name: Show test step
+        run: 'echo "Test job: running Jest tests"'
+      - run: npm test -- --ci
+
+  deploy:
+    needs: [lint, test]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Show deployment step
+        run: echo "Deployment successful"
