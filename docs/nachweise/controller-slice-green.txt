@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: ch.diethelm.backend.controller.GameControllerSliceTest
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.030 s -- in ch.diethelm.backend.controller.GameControllerSliceTest
