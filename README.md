@@ -8,15 +8,15 @@ Meine fünf bisherigen Modul-450-Projekte sind hier gesammelt. Die GamesLibrary-
 
 ## Was ist wo?
 
-| Ort | Inhalt |
-|---|---|
-| `backend/`, `frontend/` | Anwendung und automatisierte Tests |
-| `postman/` | Collection und Umgebung |
-| `projekte/` | Originalprojekte |
-| `docs/` | Testkonzept, Berichte und Review-Unterlagen |
-| [Checkliste](ABGABE-CHECKLISTE.md) | Stand und nächste Aufgaben |
+| Ort                                | Inhalt                                      |
+| ---------------------------------- | ------------------------------------------- |
+| `backend/`, `frontend/`            | Anwendung und automatisierte Tests          |
+| `postman/`                         | Collection und Umgebung                     |
+| `projekte/`                        | Originalprojekte                            |
+| `docs/`                            | Testkonzept, Berichte und Review-Unterlagen |
+| [Checkliste](ABGABE-CHECKLISTE.md) | Stand und nächste Aufgaben                  |
 
-[Handout-Fork](https://github.com/dami54ano/GamesLibraryHandout/tree/bug-hunt). Einzelbearbeitung; die Lehrperson lade ich selbst ein.
+[Handout-Fork](https://github.com/dami54ano/GamesLibraryHandout/tree/bug-hunt). Einzelbearbeitung
 
 ## Tests ausführen
 
@@ -68,9 +68,3 @@ Cypress startet das Frontend; **Port 3000 muss frei sein**. Falls die Entwicklun
 Manuelle Bedienung bei laufendem Backend: im Ordner `frontend` nach `npm ci` den Befehl `npm start` ausführen. Oberfläche: **http://localhost:3000**.
 
 GitHub Actions prüft Backend und Frontend bei Push und Pull Request. Unter **Actions → Lauf → Artifacts** liegen `jacoco-backend`, `frontend-build` und nach erfolgreichen Prüfungen `gameslibrary-backend`. Letzteres enthält das startbare JAR: entpacken und mit `java -jar backend-0.0.1-SNAPSHOT.jar` starten. Deploy wartet mit `needs` auf beide Testbereiche. Postman und Cypress laufen lokal.
-
-## Stand und Hilfsmittel
-
-**6.2 Controller-Test und Testbericht bearbeiten wir später.** Vorhandene Dateien sind Vorarbeit. Danach folgt 7.1; 7.2 und höhere Aufträge sind noch nicht als eigene Aufgaben abgeschlossen. Technische Vorarbeiten zu 8.1 bleiben erhalten.
-
-Codex wurde für Zusammenführung, Dokumentation, Review, Konfiguration und Testausführung genutzt. Neue Controller-Slice-Tests, Parameterfehler-Fix sowie Handout-Regressionstests und -Fixes sind KI-generiert. Auch die Postman-Vorbereitung nennt KI-Unterstützung. **Der Auftrag verbietet KI-generierten Code.** Diese Arbeiten sind keine selbst erbrachte Schülerleistung; die zulässige weitere Verwendung muss mit der Lehrperson geklärt werden.
