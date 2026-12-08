@@ -28,7 +28,7 @@ Bestehende Testergebnisse in den Originalberichten sind historische Nachweise. B
 
 ## Tests ausführen
 
-Voraussetzungen für den übernommenen Backend-Stand: JDK 26 und Internetzugriff für den mitgelieferten Maven-Wrapper. Die Maven-Version ist in [maven-wrapper.properties](backend/.mvn/wrapper/maven-wrapper.properties) festgelegt; lokal installiertes Maven ist nicht nötig.
+Voraussetzungen für den übernommenen Backend-Stand: JDK 26 und Internetzugriff für den mitgelieferten Maven-Wrapper. Der Wrapper lädt Maven 3.9.16, festgelegt in [maven-wrapper.properties](backend/.mvn/wrapper/maven-wrapper.properties); lokal installiertes Maven ist nicht nötig.
 
 PowerShell, aus der Repository-Wurzel:
 
