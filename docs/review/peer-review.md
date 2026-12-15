@@ -1,6 +1,6 @@
 # Peer-Review und Re-Review – ausstehend
 
-Es sind laut Bearbeiter keine bereits durchgeführten Reviews bekannt. Dieses Dokument ist eine Vorlage, kein Nachweis eines durchgeführten Reviews. Das technische [KI-Selbstreview](../review-checkliste.md) ersetzt weder das Review eines anderen Teams noch dessen Re-Review.
+Es sind laut Bearbeiter keine bereits durchgeführten Reviews bekannt. Dieses Dokument ist eine Vorlage, kein Nachweis eines durchgeführten Reviews. Das technische [KI-Selbstreview](../selbstreview.md) ersetzt weder das Review eines anderen Teams noch dessen Re-Review.
 
 ## Review eines anderen Teams
 
